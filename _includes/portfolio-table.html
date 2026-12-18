@@ -1,0 +1,30 @@
+{%- assign groups = include.projects | group_by: "group" %}
+{%- for g in groups %}
+<h3>{{ g.name }}</h3>
+{%- assign blurb = site.data.portfolio.groups[g.name] %}
+{%- if blurb %}
+<p class="portfolio-group">{{ blurb | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+{%- endif %}
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"><strong>Name</strong></th>
+      <th style="text-align: left"><strong>About</strong></th>
+      <th style="text-align: left"><strong>GitHub</strong></th>
+      <th style="text-align: left"><strong>Website</strong></th>
+      <th style="text-align: left"><strong>Status</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+{%- for p in g.items %}
+    <tr>
+      <td style="text-align: left">{{ p.name }}</td>
+      <td style="text-align: left">{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td>
+      <td style="text-align: left">{% if p.repo %}<a href="https://github.com/{{ p.repo }}">github</a>{% endif %}</td>
+      <td style="text-align: left">{% if p.site %}<a href="{{ p.site }}">website</a>{% endif %}</td>
+      <td style="text-align: left">{{ p.status }}{% if p.note %} ({{ p.note }}){% endif %}</td>
+    </tr>
+{%- endfor %}
+  </tbody>
+</table>
+{%- endfor %}
