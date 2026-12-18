@@ -26,7 +26,7 @@
       <td style="text-align: left" title="{{ p.name | escape }}">{% if link %}<a href="{{ link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</td>
       <td style="text-align: left" title="{{ about_text | strip | escape }}">{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.note %} <span class="portfolio-note">· {{ p.note }}</span>{% endif %}</td>
       <td style="text-align: left" title="{{ source | escape }}">{% if p.repo %}<a href="{{ repo_link }}">{{ source }}</a>{% elsif p.private %}<span class="portfolio-note">private repo</span>{% endif %}</td>
-      <td style="text-align: left" title="{{ p.status | escape }}">{{ p.status }}</td>
+      <td style="text-align: left" class="status status-{{ p.status | slugify }}" title="{{ p.status | escape }}">{{ p.status }}</td>
     </tr>
 {%- endfor %}
   </tbody>

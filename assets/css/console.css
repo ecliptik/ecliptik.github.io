@@ -60,6 +60,12 @@
     --bg: #24283b;
     --accent-bg: #1f2335;
     --th-bg: #3b4261;
+    --tr-alt: #303654;
+    --status-active: #9ece6a;
+    --status-maintained: #7dcfff;
+    --status-archived: #9aa2cc;
+    --status-merged: #bb9af7;
+    --status-open: #ff9e64;
     --text: #c0caf5;
     --text-light: #a9b1d6;
     --border: #565f89;
@@ -86,6 +92,12 @@
     --bg: #e1e2e7;
     --accent-bg: #d0d5e3;
     --th-bg: #c4c8da;
+    --tr-alt: #d4d7e3;
+    --status-active: #3f5a28;
+    --status-maintained: #005a7a;
+    --status-archived: #4f5884;
+    --status-merged: #6a2fc0;
+    --status-open: #8f3f00;
     --text: #3760bf;
     --text-light: #4c5e94;
     --border: #848cb5;
@@ -128,6 +140,12 @@
         --bg: #e1e2e7;
         --accent-bg: #d0d5e3;
         --th-bg: #c4c8da;
+        --tr-alt: #d4d7e3;
+        --status-active: #3f5a28;
+        --status-maintained: #005a7a;
+        --status-archived: #4f5884;
+        --status-merged: #6a2fc0;
+        --status-open: #8f3f00;
         --text: #3760bf;
         --text-light: #4c5e94;
         --border: #848cb5;
@@ -603,6 +621,16 @@ table {
     }
 }
 
+.status {
+    font-weight: bold;
+}
+
+.status-active { color: var(--status-active); }
+.status-maintained { color: var(--status-maintained); }
+.status-archived { color: var(--status-archived); }
+.status-merged { color: var(--status-merged); }
+.status-open { color: var(--status-open); }
+
 .portfolio-note {
     opacity: 0.7;
     white-space: nowrap;
@@ -631,24 +659,7 @@ table caption {
 }
 
 tr:nth-child(even) {
-    background: var(--accent-bg);
-}
-
-/* Dark mode: better contrast for alternating table rows */
-[data-theme="dark"] tr:nth-child(even) {
-    background: #2a2f47;
-}
-
-/* Default dark theme (when no theme attribute set) */
-:root:not([data-theme]) tr:nth-child(even) {
-    background: #2a2f47;
-}
-
-/* Respect system preference when JavaScript is disabled */
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme]) tr:nth-child(even) {
-        background: #2a2f47;
-    }
+    background: var(--tr-alt);
 }
 
 /* ============================================

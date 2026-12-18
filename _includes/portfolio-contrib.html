@@ -24,7 +24,7 @@
       <td style="text-align: left" title="{{ p.name | escape }}">{% if link %}<a href="{{ link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</td>
       <td style="text-align: left" title="{{ p.about | markdownify | strip_html | strip | escape }}">{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td>
       <td style="text-align: left" title="{{ prs_text | strip | escape }}">{% if p.prs_link %}<a href="{{ p.prs_link }}">{{ p.prs_label }}</a>{% else %}{% for pr in p.prs %}{% assign parts = pr | split: "#" %}{% assign rname = parts[0] | split: "/" | last %}<a href="https://github.com/{{ parts[0] }}/pull/{{ parts[1] }}">{% if parts[0] != p.repo %}{{ rname }}{% endif %}#{{ parts[1] }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</td>
-      <td style="text-align: left" title="{{ p.status | escape }}">{{ p.status }}</td>
+      <td style="text-align: left" class="status status-{{ p.status | slugify }}" title="{{ p.status | escape }}">{{ p.status }}</td>
     </tr>
 {%- endfor %}
   </tbody>
