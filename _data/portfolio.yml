@@ -43,17 +43,17 @@ spotlight:
 
 # One line under each group heading on /portfolio/.
 groups:
-  Machiya: "A set of small self-hosted apps for finding what I've read, built around my [Obsidian](https://obsidian.md) vault."
+  Machiya: "A set of small self-hosted apps for finding what I've read, built on [Obsidian](https://obsidian.md), [Nogon](https://nogon.eu/), [SearXNG](https://docs.searxng.org/) and [Forgejo](https://forgejo.org/)."
   DOS: "Games and tools ported to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) and tested on real 486 and Pentium PCs."
-  Classic Macintosh: "Software for my [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) and other 68k Macs, so they can still get online."
-  Haiku: "Software for [Haiku](https://www.haiku-os.org/), the open source operating system that carries on from BeOS."
-  iPhone and Mac: "Native apps for my iPhone, iPad and Mac."
+  Classic Macintosh: "Software for my [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) and other [68k Macs](https://en.wikipedia.org/wiki/Classic_Mac_OS), so they can still get online."
+  Haiku: "Software for [Haiku](https://www.haiku-os.org/), the open source operating system that carries on from [BeOS](https://en.wikipedia.org/wiki/BeOS)."
+  iPhone and Mac: "Native apps for my [iPhone](https://www.apple.com/iphone/), [iPad](https://www.apple.com/ipad/) and [Mac](https://www.apple.com/mac/)."
   Tools: "Everything else, from desktop and terminal tools to keyboard firmware and the setup my AI agents work in."
-  Site and homelab: "This site and the Docker setup behind my home server."
-  Self-hosting: "Services I've run at home in Docker containers."
-  Bots and music: "Small bots for Slack and HipChat, and a few music experiments."
-  Cloud and ops: "Pieces of my DevOps work, from Kubernetes and Rancher to Chef."
-  Retro and gadgets: "Odds and ends for Raspberry Pis, keyboards, a DevTerm and SteamOS, plus a CMS from 2004."
+  Site and homelab: "This site and the [Docker](https://www.docker.com/) setup behind my home server."
+  Self-hosting: "Services I've run at home in [Docker](https://www.docker.com/) containers."
+  Bots and music: "Small bots for [Slack](https://slack.com/) and [HipChat](https://en.wikipedia.org/wiki/HipChat), and a few music experiments."
+  Cloud and ops: "Pieces of my DevOps work, from [Kubernetes](https://kubernetes.io/) and [Rancher](https://rancher.com/) to [Chef](https://www.chef.io/)."
+  Retro and gadgets: "Odds and ends for [Raspberry Pis](https://www.raspberrypi.com/), keyboards, a [DevTerm](https://www.clockworkpi.com/devterm) and [SteamOS](https://store.steampowered.com/steamos), plus a CMS from 2004."
 
 ai:
   - name: Konbini
@@ -77,7 +77,7 @@ ai:
   - name: Shiori
     repo: machiya-kobo/shiori
     site: https://machiya-kobo.github.io/
-    about: "One search for [Hister](https://github.com/asciimoo/nogon), [SearXNG](https://github.com/searxng/searxng) and more"
+    about: "One search for [Nogon](https://nogon.eu/), [SearXNG](https://github.com/searxng/searxng) and more"
     status: Active
     group: Machiya
   - name: Machiya
