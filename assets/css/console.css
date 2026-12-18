@@ -59,6 +59,7 @@
     /* TokyoNight-Storm (Dark) theme - default */
     --bg: #24283b;
     --accent-bg: #1f2335;
+    --th-bg: #3b4261;
     --text: #c0caf5;
     --text-light: #a9b1d6;
     --border: #565f89;
@@ -84,6 +85,7 @@
 [data-theme="light"] {
     --bg: #e1e2e7;
     --accent-bg: #d0d5e3;
+    --th-bg: #c4c8da;
     --text: #3760bf;
     --text-light: #4c5e94;
     --border: #848cb5;
@@ -125,6 +127,7 @@
     :root:not([data-theme]) {
         --bg: #e1e2e7;
         --accent-bg: #d0d5e3;
+        --th-bg: #c4c8da;
         --text: #3760bf;
         --text-light: #4c5e94;
         --border: #848cb5;
@@ -556,9 +559,19 @@ table {
     margin: calc(var(--global-space) / 2) 0;
 }
 
-.portfolio-list li {
-    margin-bottom: 0.25em;
+.portfolio-table-wrap {
+    overflow-x: auto;
 }
+
+.portfolio-table {
+    table-layout: fixed;
+    min-width: 44em;
+}
+
+.portfolio-table .col-name { width: 22%; }
+.portfolio-table .col-about { width: 40%; }
+.portfolio-table .col-github { width: 26%; }
+.portfolio-table .col-status { width: 12%; }
 
 table td, table th {
     vertical-align: top;
@@ -570,6 +583,7 @@ table td, table th {
 
 table thead th {
     font-size: 1em;
+    background: var(--th-bg);
 }
 
 table tfoot tr th {
