@@ -59,6 +59,7 @@
     /* TokyoNight-Storm (Dark) theme - default */
     --bg: #24283b;
     --accent-bg: #1f2335;
+    --th-bg: #3b4261;
     --text: #c0caf5;
     --text-light: #a9b1d6;
     --border: #565f89;
@@ -84,6 +85,7 @@
 [data-theme="light"] {
     --bg: #e1e2e7;
     --accent-bg: #d0d5e3;
+    --th-bg: #c4c8da;
     --text: #3760bf;
     --text-light: #4c5e94;
     --border: #848cb5;
@@ -125,6 +127,7 @@
     :root:not([data-theme]) {
         --bg: #e1e2e7;
         --accent-bg: #d0d5e3;
+        --th-bg: #c4c8da;
         --text: #3760bf;
         --text-light: #4c5e94;
         --border: #848cb5;
@@ -525,6 +528,70 @@ table {
     font-size: var(--global-font-size);
 }
 
+.portfolio-spotlight {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
+    gap: calc(var(--global-space) * 2);
+    margin: var(--global-line-height) 0;
+}
+
+.spotlight-item {
+    border: 1px solid var(--border);
+    padding: var(--global-space);
+}
+
+.spotlight-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: var(--accent-bg);
+}
+
+.spotlight-item h3 {
+    margin: calc(var(--global-space) / 2) 0 0 0;
+}
+
+.spotlight-item h3::before {
+    content: none;
+}
+
+.spotlight-item p {
+    margin: calc(var(--global-space) / 2) 0;
+}
+
+.portfolio-table-wrap {
+    overflow-x: auto;
+}
+
+.portfolio-table {
+    min-width: 40em;
+}
+
+.portfolio-table th:not(:nth-child(2)),
+.portfolio-table td:not(:nth-child(2)) {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.portfolio-table td:nth-child(2) {
+    min-width: 18em;
+}
+
+.portfolio-contrib td:nth-child(3) {
+    white-space: normal;
+    width: auto;
+    min-width: 12em;
+}
+
+.portfolio-contrib td:nth-child(3) a {
+    white-space: nowrap;
+}
+
+.portfolio-note {
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
 table td, table th {
     vertical-align: top;
     border: 1px solid var(--text);
@@ -535,6 +602,7 @@ table td, table th {
 
 table thead th {
     font-size: 1em;
+    background: var(--th-bg);
 }
 
 table tfoot tr th {

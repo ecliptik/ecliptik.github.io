@@ -1,0 +1,447 @@
+# Projects for /portfolio/. One list per table: ai (since 2026, built with
+# Claude Code) and artisanal (before 2026, hand-written).
+# Fields: name, repo (owner/name on GitHub, omit for private), site (URL),
+# about (Markdown, one line), status (Active, Maintained, Archived or private),
+# note (shown after the status), group (heading on the grouped layout).
+
+# Spotlight at the top of /portfolio/, in this order. Images are screenshots
+# already published in each project's repo, site or a post here.
+spotlight:
+  - name: Flynn
+    repo: ecliptik/flynn
+    site: https://ecliptik.github.io/flynn/
+    image: /assets/images/portfolio/flynn.png
+    alt: Flynn on System 7 with 256 colors, running Claude Code, neofetch and a BBS in three windows
+    text: "A Telnet and [Finger](https://en.wikipedia.org/wiki/Finger_(protocol)) client for [classic 68k Macintoshes](https://en.wikipedia.org/wiki/Classic_Mac_OS). VT100 and xterm emulation, so BBSes and [tmux](https://github.com/tmux/tmux) look right on System 6."
+  - name: fluxland
+    repo: ecliptik/fluxland
+    image: /assets/images/portfolio/fluxland.jpg
+    alt: The fluxland root menu over a Great Wave wallpaper
+    text: "[Fluxbox](http://fluxbox.org/), but for [Wayland](https://wayland.freedesktop.org/). It reads your old Fluxbox config and styles as they are."
+  - name: Geomys
+    repo: ecliptik/geomys
+    site: https://ecliptik.github.io/geomys/
+    image: /assets/images/portfolio/geomys.png
+    alt: Geomys browsing the SDF gopher server on System 6
+    text: "A [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser for [classic Macintosh 68k systems](https://en.wikipedia.org/wiki/Classic_Mac_OS). Runs on System 6 and 7; my [512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) browses gopherspace with it."
+  - name: Machiya
+    repo: machiya-kobo/machiya
+    site: https://machiya-kobo.github.io/
+    image: /assets/images/portfolio/machiya.jpg
+    alt: Shiori, the Machiya search app, with web results and saved pages together
+    text: "Small self-hosted apps for finding what you've read: your [saved pages](https://github.com/asciimoo/nogon), the web, your [notes](https://obsidian.md) and your code."
+  - name: doskutsu
+    repo: ecliptik/doskutsu
+    image: /assets/images/portfolio/doskutsu.png
+    alt: The DOSKUTSU title screen
+    text: "A port of [Cave Story](https://en.wikipedia.org/wiki/Cave_Story) to [DOS](https://en.wikipedia.org/wiki/MS-DOS) using [SDL](https://www.libsdl.org/). Plays on real 1990s PCs, tuned on a 486 and a Pentium OverDrive."
+  - name: vcctrl
+    repo: ecliptik/vcctrl
+    image: /assets/images/portfolio/vcctrl.jpg
+    alt: The vcctrl web KVM showing a Macintosh 512Ke at the Finder
+    text: "A [Raspberry Pi](https://www.raspberrypi.com/) KVM for retro and modern computers that a person or an AI agent can drive. Claude uses it to test software on a real [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K)."
+
+# One line under each group heading on /portfolio/.
+groups:
+  Machiya: "A set of small self-hosted apps for finding what I've read, built on [Obsidian](https://obsidian.md), [Nogon](https://nogon.eu/), [SearXNG](https://docs.searxng.org/) and [Forgejo](https://forgejo.org/)."
+  DOS: "Games and tools ported to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) and tested on real 486 and Pentium PCs."
+  Classic Macintosh: "Software for my [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) and other [68k Macs](https://en.wikipedia.org/wiki/Classic_Mac_OS), so they can still get online."
+  Haiku: "Software for [Haiku](https://www.haiku-os.org/), the open source operating system that carries on from [BeOS](https://en.wikipedia.org/wiki/BeOS)."
+  iPhone and Mac: "Native apps for my [iPhone](https://www.apple.com/iphone/), [iPad](https://www.apple.com/ipad/) and [Mac](https://www.apple.com/mac/)."
+  Tools: "Everything else, from desktop and terminal tools to keyboard firmware and the setup my AI agents work in."
+  Site and homelab: "This site and the [Docker](https://www.docker.com/) setup behind my home server."
+  Self-hosting: "Services I've run at home in [Docker](https://www.docker.com/) containers."
+  Bots and music: "Small bots for [Slack](https://slack.com/) and [HipChat](https://en.wikipedia.org/wiki/HipChat), and a few music experiments."
+  Cloud and ops: "Pieces of my DevOps work, from [Kubernetes](https://kubernetes.io/) and [Rancher](https://rancher.com/) to [Chef](https://www.chef.io/)."
+  Retro and gadgets: "Odds and ends for [Raspberry Pis](https://www.raspberrypi.com/), keyboards, a [DevTerm](https://www.clockworkpi.com/devterm) and [SteamOS](https://store.steampowered.com/steamos), plus a CMS from 2004."
+  Built with AI agents: "Fixes and features I sent upstream to projects I use, built with [Claude Code](https://claude.com/claude-code)."
+  Hand-crafted: "Patches I wrote by hand for open source projects, mostly around [Docker](https://www.docker.com/), [Kubernetes](https://kubernetes.io/) and [SteamOS](https://store.steampowered.com/steamos)."
+
+ai:
+  - name: Konbini
+    repo: machiya-kobo/konbini
+    site: https://machiya-kobo.github.io/
+    about: "Kanban board from [Obsidian](https://obsidian.md) notes"
+    status: Active
+    group: Machiya
+  - name: Kura
+    repo: machiya-kobo/kura
+    site: https://machiya-kobo.github.io/
+    about: "[Obsidian](https://obsidian.md) vault reader with search"
+    status: Active
+    group: Machiya
+  - name: Niwa
+    repo: machiya-kobo/niwa
+    site: https://machiya-kobo.github.io/
+    about: "Digital garden for the Web, [Gemini](https://geminiprotocol.net/) and [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol))"
+    status: Active
+    group: Machiya
+  - name: Shiori
+    repo: machiya-kobo/shiori
+    site: https://machiya-kobo.github.io/
+    about: "One search for [Nogon](https://nogon.eu/), [SearXNG](https://github.com/searxng/searxng) and more"
+    status: Active
+    group: Machiya
+  - name: Machiya
+    repo: machiya-kobo/machiya
+    site: https://machiya-kobo.github.io/
+    about: "Self-hosted apps for finding what you've read"
+    status: Active
+    group: Machiya
+
+  - name: doskutsu
+    repo: ecliptik/doskutsu
+    about: "[Cave Story](https://en.wikipedia.org/wiki/Cave_Story) on [DOS](https://en.wikipedia.org/wiki/MS-DOS) with [SDL](https://www.libsdl.org/)"
+    status: Active
+    group: DOS
+  - name: DOSAGS
+    repo: ecliptik/dosags
+    about: "[Adventure Game Studio](https://www.adventuregamestudio.co.uk/) on DOS"
+    status: Active
+    group: DOS
+  - name: sdl-dos-ports
+    repo: ecliptik/sdl-dos-ports
+    about: "Hub for [SDL](https://www.libsdl.org/) game ports to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)"
+    status: Active
+    group: DOS
+  - name: dossage
+    repo: ecliptik/dossage
+    about: "[Passage](https://en.wikipedia.org/wiki/Passage_(video_game)) on DOS with [SDL](https://www.libsdl.org/)"
+    status: Maintained
+    group: DOS
+  - name: vellm
+    repo: ecliptik/vellm
+    about: "[llama2.c](https://github.com/karpathy/llama2.c) on [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)"
+    status: Archived
+    group: DOS
+  - name: dinspect
+    about: "DOS system info, a [dosfetch](https://github.com/leahneukirchen/dosfetch) port"
+    status: Active
+    private: true
+    group: DOS
+  - name: g2k
+    about: "Boot setup for a Pentium DOS test rig"
+    status: Maintained
+    private: true
+    group: DOS
+
+  - name: Flynn
+    repo: ecliptik/flynn
+    site: https://ecliptik.github.io/flynn/
+    about: "Telnet and [Finger](https://en.wikipedia.org/wiki/Finger_(protocol)) for [classic 68k Macs](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: Geomys
+    repo: ecliptik/geomys
+    site: https://ecliptik.github.io/geomys/
+    about: "[Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser for [classic 68k Macs](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: Topica
+    repo: ecliptik/topica
+    about: "[Markdown](https://daringfireball.net/projects/markdown/) writer for [classic Mac](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: talkip
+    repo: ecliptik/talkip
+    about: "TCP/IP over [LocalTalk](https://en.wikipedia.org/wiki/LocalTalk) for the [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: daynaport-68000-fix
+    repo: ecliptik/daynaport-68000-fix
+    about: "DaynaPORT driver fix for 68000 Macs"
+    status: Maintained
+    group: Classic Macintosh
+
+  - name: ioq3-haiku
+    repo: ecliptik/ioq3-haiku
+    about: "[Quake 3](https://ioquake3.org/) for [Haiku](https://www.haiku-os.org/)"
+    status: Active
+    group: Haiku
+  - name: geomys-haiku
+    repo: ecliptik/geomys-haiku
+    about: "Geomys for [Haiku](https://www.haiku-os.org/) and [BeOS](https://en.wikipedia.org/wiki/BeOS)"
+    status: Active
+    note: code not on GitHub yet
+    group: Haiku
+  - name: psdoom-plus
+    repo: ecliptik/psdoom-plus
+    about: "[psDooM](https://psdoom.sourceforge.net/) process manager remake"
+    status: Maintained
+    group: Haiku
+
+  - name: Hi-MD
+    repo: ecliptik/hi-md
+    site: https://ecliptik.github.io/hi-md/
+    about: "[Navidrome](https://www.navidrome.org/) and [Subsonic](https://www.subsonic.org/) player for iPhone and Mac"
+    status: Active
+    group: iPhone and Mac
+  - name: Onigiri
+    repo: ecliptik/onigiri
+    site: https://ecliptik.github.io/onigiri/
+    about: "Calorie tracking for iPhone and iPad"
+    status: Active
+    group: iPhone and Mac
+
+  - name: vcctrl
+    repo: ecliptik/vcctrl
+    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM for old computers"
+    status: Active
+    group: Tools
+  - name: fluxland
+    repo: ecliptik/fluxland
+    about: "[Fluxbox](http://fluxbox.org/) for [Wayland](https://wayland.freedesktop.org/)"
+    status: Maintained
+    group: Tools
+  - name: muxscribe
+    repo: ecliptik/muxscribe
+    about: "[tmux](https://github.com/tmux/tmux) activity to dev logs"
+    status: Archived
+    group: Tools
+  - name: ruby-gopher
+    repo: ecliptik/ruby-gopher
+    about: "[Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) server in [Ruby](https://www.ruby-lang.org/)"
+    status: Archived
+    group: Tools
+  - name: ekirtsc
+    about: "[Counter-Strike](https://en.wikipedia.org/wiki/Counter-Strike) beta servers for Linux and BSD"
+    status: Active
+    private: true
+    group: Tools
+  - name: Agent Workshop
+    about: "Message bus for coding agents"
+    status: Active
+    private: true
+    group: Tools
+  - name: Techō
+    about: "Where I answer and approve agent requests"
+    status: Active
+    private: true
+    group: Tools
+  - name: Webtoons Shelf
+    about: "Offline [webtoon](https://www.webtoons.com/) library for iPads and [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator)"
+    status: Maintained
+    private: true
+    group: Tools
+
+artisanal:
+  - name: ecliptik.com
+    repo: ecliptik/ecliptik.github.io
+    about: "This site, since 2004, on [Jekyll](https://jekyllrb.com/)"
+    status: Active
+    note: AI-assisted since 2026
+    group: Site and homelab
+  - name: homelab
+    about: "[Docker](https://www.docker.com/) stacks for my home server"
+    status: Active
+    private: true
+    note: AI-assisted since 2026
+    group: Site and homelab
+  - name: dockerfiles
+    repo: ecliptik/dockerfiles
+    about: "Assorted [Dockerfiles](https://docs.docker.com/reference/dockerfile/)"
+    status: Archived
+    group: Site and homelab
+
+  - name: tailscale-proxy
+    repo: ecliptik/tailscale-proxy
+    about: "[Tailscale](https://tailscale.com/) exit node as a VPN proxy"
+    status: Archived
+    group: Self-hosting
+  - name: tailscale-privacy-frontends
+    repo: ecliptik/tailscale-privacy-frontends
+    about: "Privacy frontends over [Tailscale](https://tailscale.com/)"
+    status: Archived
+    group: Self-hosting
+  - name: docker-openvpn
+    repo: ecliptik/docker-openvpn
+    about: "[OpenVPN](https://openvpn.net/) and [Transmission](https://transmissionbt.com/) in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: docker-minecraft
+    repo: ecliptik/docker-minecraft
+    about: "[Minecraft](https://www.minecraft.net/) server in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: doomsday
+    repo: ecliptik/doomsday
+    about: "[Doomsday Engine](https://dengine.net/) in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: tor-relay
+    repo: ecliptik/tor-relay
+    about: "[Tor](https://www.torproject.org/) relay in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: squid-proxy
+    repo: ecliptik/squid-proxy
+    about: "[Squid](https://www.squid-cache.org/) transparent proxy in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: tcpwrapper-update
+    repo: ecliptik/tcpwrapper-update
+    about: "Keeps [TCP Wrappers](https://en.wikipedia.org/wiki/TCP_Wrappers) hosts.allow current"
+    status: Archived
+    group: Self-hosting
+  - name: vuze-systemd
+    repo: ecliptik/vuze-systemd
+    about: "[Vuze](https://en.wikipedia.org/wiki/Vuze) service for [systemd](https://systemd.io/)"
+    status: Archived
+    group: Self-hosting
+
+  - name: steve-dave
+    repo: ecliptik/steve-dave
+    about: "Random [Slack](https://slack.com/) status"
+    status: Archived
+    group: Bots and music
+  - name: walt-grover
+    repo: ecliptik/walt-grover
+    about: "[Spotify](https://www.spotify.com/) track as [Slack](https://slack.com/) status"
+    status: Archived
+    group: Bots and music
+  - name: jack-burton
+    repo: ecliptik/jack-burton
+    about: "[Last.fm](https://www.last.fm/) scrobble grabber"
+    status: Archived
+    group: Bots and music
+  - name: minidisc-playlist
+    repo: ecliptik/minidisc-playlist
+    about: "[Spotify](https://www.spotify.com/) playlist made with [Terraform](https://www.terraform.io/)"
+    status: Archived
+    group: Bots and music
+  - name: megabot
+    repo: ecliptik/megabot
+    about: "[Mega](https://mega.io/) uploads with Slack alerts"
+    status: Archived
+    group: Bots and music
+  - name: hubot-donkey
+    repo: ecliptik/hubot-donkey
+    about: "Donkey, a [Hubot](https://hubot.github.com/)"
+    status: Archived
+    group: Bots and music
+  - name: coffee-and-pie
+    repo: ecliptik/coffee-and-pie
+    about: "Random [HipChat](https://en.wikipedia.org/wiki/HipChat) messages"
+    status: Archived
+    group: Bots and music
+  - name: github2hipchat
+    repo: ecliptik/github2hipchat
+    about: "GitHub events to [HipChat](https://en.wikipedia.org/wiki/HipChat)"
+    status: Archived
+    group: Bots and music
+
+  - name: gill-hicks
+    repo: ecliptik/gill-hicks
+    about: "[Flask](https://flask.palletsprojects.com/) on [Kubernetes](https://kubernetes.io/) with [Terraform](https://www.terraform.io/)"
+    status: Archived
+    group: Cloud and ops
+  - name: docker-siege
+    repo: ecliptik/docker-siege
+    about: "[Siege](https://github.com/JoeDog/siege) load testing in Docker"
+    status: Archived
+    group: Cloud and ops
+  - name: rancher-prometheus
+    repo: ecliptik/rancher-prometheus
+    about: "[Prometheus](https://prometheus.io/) for [Rancher](https://rancher.com/)"
+    status: Archived
+    group: Cloud and ops
+  - name: openafs-cookbook
+    repo: ecliptik/openafs-cookbook
+    about: "[Chef](https://www.chef.io/) cookbook for [OpenAFS](https://en.wikipedia.org/wiki/OpenAFS)"
+    status: Archived
+    group: Cloud and ops
+
+  - name: rpi
+    repo: ecliptik/rpi
+    about: "[Raspberry Pi](https://www.raspberrypi.com/) odds and ends"
+    status: Archived
+    group: Retro and gadgets
+  - name: devterm
+    repo: ecliptik/devterm
+    about: "[DevTerm](https://www.clockworkpi.com/devterm) odds and ends"
+    status: Archived
+    group: Retro and gadgets
+  - name: qmk_firmware-germ
+    repo: ecliptik/qmk_firmware-germ
+    about: "[QMK](https://qmk.fm/) firmware for gBoards"
+    status: Archived
+    group: Retro and gadgets
+  - name: steamos-custom
+    repo: ecliptik/steamos-custom
+    about: "Tweaked [SteamOS](https://store.steampowered.com/steamos) install"
+    status: Archived
+    group: Retro and gadgets
+  - name: technolust
+    repo: ecliptik/technolust
+    about: "A 2004 [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle)) CMS"
+    status: Archived
+    group: Retro and gadgets
+
+# Upstream work. prs: "owner/repo#N"; a PR in the row's own repo shows as #N, others as repo#N.
+contributed:
+  - name: Snow
+    repo: twvd/snow
+    about: "Disk drive fix and HD20 external disk support for the [Macintosh](https://en.wikipedia.org/wiki/Macintosh_128K) emulator"
+    prs: [twvd/snow#405, twvd/snow#475]
+    status: Merged
+    group: Built with AI agents
+  - name: Rainy 75 ZMK
+    repo: scholzri/rainy75-zmk
+    about: "USB wake and reconnect fixes, RGB effects and an LED map fix for the [ZMK](https://zmk.dev/) firmware"
+    prs_link: https://github.com/scholzri/rainy75-zmk/pulls?q=is%3Apr+author%3Aecliptik+is%3Amerged
+    prs_label: 15 PRs
+    status: Merged
+    group: Built with AI agents
+  - name: Stephenson's Rocket
+    repo: steamos-community/stephensons-rocket
+    about: "[SteamOS](https://store.steampowered.com/steamos) installer builds: disk auto-select, xorriso, gen.sh"
+    prs: [steamos-community/stephensons-rocket#7, steamos-community/stephensons-rocket#8, steamos-community/stephensons-rocket#11, steamos-community/stephensons-rocket#12, steamos-community/stephensons-rocket#13, steamos-community/stephensons-rocket#17, steamos-community/stephensons-rocket#25, steamos-community/stephensons-rocket#26]
+    status: Merged
+    group: Hand-crafted
+  - name: Ansible docker module
+    repo: ansible/ansible-modules-core
+    about: "[Docker](https://www.docker.com/) memory and API version fixes for [Ansible](https://www.ansible.com/)"
+    prs: [ansible/ansible-modules-core#1767, ansible/ansible-modules-core#1830]
+    status: Merged
+    group: Hand-crafted
+  - name: confd
+    repo: kelseyhightower/confd
+    about: "[Rancher](https://rancher.com/) metadata docs and a [Redis](https://redis.io/) example"
+    prs: [kelseyhightower/confd#435, kelseyhightower/confd#440]
+    status: Merged
+    group: Hand-crafted
+  - name: Raspberry Pi Kubernetes
+    site: https://blog.hypriot.com/
+    about: "[Kubernetes](https://kubernetes.io/) on the [Raspberry Pi](https://www.raspberrypi.com/): a kernel cgroup fix and guide updates"
+    prs: [DieterReuter/image-builder-rpi64#41, hypriot/blog#63, hypriot/blog#72]
+    status: Merged
+    group: Hand-crafted
+  - name: sbp_packer
+    repo: schubergphilis/sbp_packer
+    about: "[Chef](https://www.chef.io/) cookbook for [Packer](https://www.packer.io/): download fix and version selection"
+    prs: [schubergphilis/sbp_packer#10, schubergphilis/sbp_packer#11, schubergphilis/sbp_packer#13]
+    status: Merged
+    group: Hand-crafted
+  - name: Nukkit
+    repo: CloudburstMC/Nukkit
+    about: "[Docker](https://www.docker.com/) setup for the [Minecraft](https://www.minecraft.net/) server"
+    prs: [CloudburstMC/Nukkit#413]
+    status: Merged
+    group: Hand-crafted
+  - name: Goldfish
+    repo: Caiyeon/goldfish
+    about: "Docker Compose setup for the [Vault](https://www.vaultproject.io/) UI"
+    prs: [Caiyeon/goldfish#87]
+    status: Merged
+    group: Hand-crafted
+  - name: qmk-combos
+    repo: qmk-combos/combos
+    about: "[Kubernetes](https://kubernetes.io/) command combos for [QMK](https://qmk.fm/) keyboards"
+    prs: [qmk-combos/combos#1]
+    status: Merged
+    group: Hand-crafted
+  - name: Dockerfiles for other projects
+    about: "[Docker](https://www.docker.com/) images and multi-stage builds for other open source projects"
+    prs: [freedomotic/freedomotic#444, quokkaproject/quokka#671, iamtrask/PySonar#60, openebs-archive/maya#119, mesaugat/express-api-es6-starter#11, UniversityOfHelsinkiCS/labtool#702, CodeForFoco/fd-servicedirectory#34, anantdgoel/ProjectFib#18, anantdgoel/ProjectFib#25, piotrmurach/github_cli#20]
+    status: Merged
+    group: Hand-crafted
