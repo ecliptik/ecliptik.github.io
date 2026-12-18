@@ -44,7 +44,7 @@ Software projects I've written, in two tables. **Artisanal** projects were start
 | Minidisc | A fork of the Minidisc iOS music player (Subsonic/Navidrome client) | | | private |
 | Webtoons Shelf | A home server that keeps a webtoon library for iPads and Netscape 4 | | | private |
 | Rainy 75 | ZMK firmware and keymap for a Wobkey Rainy 75 Pro keyboard | | | private |
-| g2k | Boot configuration for a Gateway 2000 test rig, driven headless | | | private |
+| g2k | Boot configuration for a Pentium DOS test rig, driven headless | | | private |
 
 </div>
 
