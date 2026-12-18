@@ -29,7 +29,7 @@ spotlight:
     site: https://machiya-kobo.github.io/
     image: /assets/images/portfolio/machiya.jpg
     alt: Shiori, the Machiya search app, with web results and saved pages together
-    text: "Small self-hosted apps for finding what you've read: your saved pages, the web, your notes and your code."
+    text: "Small self-hosted apps for finding what you've read: your [saved pages](https://github.com/asciimoo/nogon), the web, your [notes](https://obsidian.md) and your code."
   - name: doskutsu
     repo: ecliptik/doskutsu
     image: /assets/images/portfolio/doskutsu.png
