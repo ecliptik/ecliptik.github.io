@@ -10,6 +10,8 @@ Software projects I've written, in two tables. **Artisanal** projects were start
 
 ## AI
 
+<div class="table-scroll" markdown="1">
+
 | **Name** | **About** | **GitHub** | **Site** | **Status** |
 | :--- | :--- | :--- | :--- | :--- |
 | Konbini | The project board for Machiya: turns Obsidian notes into a kanban board | [machiya-kobo/konbini](https://github.com/machiya-kobo/konbini) | [machiya-kobo.github.io](https://machiya-kobo.github.io/) | active |
@@ -44,7 +46,11 @@ Software projects I've written, in two tables. **Artisanal** projects were start
 | Rainy 75 | ZMK firmware and keymap for a Wobkey Rainy 75 Pro keyboard | | | private |
 | g2k | Boot configuration for a Gateway 2000 test rig, driven headless | | | private |
 
+</div>
+
 ## Artisanal
+
+<div class="table-scroll" markdown="1">
 
 | **Name** | **About** | **GitHub** | **Site** | **Status** |
 | :--- | :--- | :--- | :--- | :--- |
@@ -103,3 +109,5 @@ Software projects I've written, in two tables. **Artisanal** projects were start
 | steamos-custom | SteamOS install configuration with various tweaks | [ecliptik/steamos-custom](https://github.com/ecliptik/steamos-custom) | | inactive since 2013 |
 | aws | AWS scripts and things | [ecliptik/aws](https://github.com/ecliptik/aws) | | inactive since 2012 |
 | puppet | Puppet config for EC2 | [ecliptik/puppet](https://github.com/ecliptik/puppet) | | inactive since 2012 |
+
+</div>

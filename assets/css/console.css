@@ -525,6 +525,14 @@ table {
     font-size: var(--global-font-size);
 }
 
+.table-scroll {
+    overflow-x: auto;
+}
+
+.table-scroll table {
+    min-width: 40em;
+}
+
 table td, table th {
     vertical-align: top;
     border: 1px solid var(--text);
