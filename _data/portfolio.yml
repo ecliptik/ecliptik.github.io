@@ -132,7 +132,7 @@ ai:
     group: DOS
   - name: Links 386
     about: "[Links 386 Pro](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in the browser with [js-dos](https://js-dos.com/)"
-    status: Maintained
+    status: Active
     private: true
     group: DOS
 
