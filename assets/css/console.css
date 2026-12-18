@@ -525,6 +525,10 @@ table {
     font-size: var(--global-font-size);
 }
 
+.portfolio-toc a {
+    margin-right: 1.5ch;
+}
+
 .portfolio-spotlight {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
