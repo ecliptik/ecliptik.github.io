@@ -44,10 +44,11 @@ spotlight:
 # One line under each group heading on /portfolio/.
 groups:
   Machiya: "A set of small self-hosted apps for finding what I've read, built on [Obsidian](https://obsidian.md), [Nogon](https://nogon.eu/), [SearXNG](https://docs.searxng.org/) and [Forgejo](https://forgejo.org/)."
-  DOS: "Games and tools ported to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) and tested on real 486 and Pentium PCs."
+  DOS: "Games and tools ported to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) and tested on real 486 and Pentium PCs, plus a few things for my [Gateway 2000](https://en.wikipedia.org/wiki/Gateway,_Inc.)."
   Classic Macintosh: "Software for my [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) and other [68k Macs](https://en.wikipedia.org/wiki/Classic_Mac_OS), so they can still get online."
   Haiku: "Software for [Haiku](https://www.haiku-os.org/), the open source operating system that carries on from [BeOS](https://en.wikipedia.org/wiki/BeOS)."
   iPhone and Mac: "Native apps for my [iPhone](https://www.apple.com/iphone/), [iPad](https://www.apple.com/ipad/) and [Mac](https://www.apple.com/mac/)."
+  Home: "The house and the server in it: a model of the house, water and energy monitoring, a doorbell, and live TV on an old [Trinitron](https://en.wikipedia.org/wiki/Trinitron)."
   Tools: "Everything else, from desktop and terminal tools to keyboard firmware and the setup my AI agents work in."
   Site and homelab: "This site and the [Docker](https://www.docker.com/) setup behind my home server."
   Self-hosting: "Services I've run at home in [Docker](https://www.docker.com/) containers."
@@ -124,6 +125,16 @@ ai:
     status: Maintained
     private: true
     group: DOS
+  - name: retroweb
+    about: "The 2002 ecliptik.com, served to [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator) on my Gateway 2000"
+    status: Maintained
+    private: true
+    group: DOS
+  - name: Links 386
+    about: "[Links 386 Pro](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in the browser with [js-dos](https://js-dos.com/)"
+    status: Maintained
+    private: true
+    group: DOS
 
   - name: Flynn
     repo: ecliptik/flynn
@@ -151,6 +162,11 @@ ai:
     repo: ecliptik/daynaport-68000-fix
     about: "DaynaPORT driver fix for 68000 Macs"
     status: Maintained
+    group: Classic Macintosh
+  - name: TashTalk Share
+    about: "File share for the 512Ke over [LocalTalk](https://en.wikipedia.org/wiki/LocalTalk), on a [TashTalk](https://github.com/lampmerchant/tashtalk) Pi"
+    status: Maintained
+    private: true
     group: Classic Macintosh
 
   - name: ioq3-haiku
@@ -183,9 +199,50 @@ ai:
     status: Active
     group: iPhone and Mac
 
+  - name: House model
+    about: "3D webpage of our house, built from tape-measure readings"
+    status: Maintained
+    private: true
+    group: Home
+  - name: Water meter
+    about: "Whole-house water monitor: a [Pro Mini](https://docs.arduino.cc/retired/boards/arduino-pro-mini/) on two AAs reads the meter over [LoRa](https://en.wikipedia.org/wiki/LoRa)"
+    status: Active
+    private: true
+    group: Home
+  - name: denki
+    about: "Home energy dashboard: rooftop solar against grid use, with a solar forecast"
+    status: Maintained
+    private: true
+    group: Home
+  - name: Home Assistant TP-Link fix
+    about: "Custom [Home Assistant](https://www.home-assistant.io/) integration that brings [Kasa](https://www.kasasmart.com/) HS200 switches back on their new firmware"
+    status: Active
+    private: true
+    group: Home
+  - name: Pro Micro doorbell
+    about: "Battery key-switch doorbell on a [SparkFun Pro Micro](https://www.sparkfun.com/products/12640)"
+    status: Maintained
+    private: true
+    group: Home
+  - name: genkan
+    about: "Front-door status page for my home server: hosts, jobs, backups and alerts"
+    status: Active
+    private: true
+    group: Home
+  - name: ErsatzTV channels
+    about: "Cable-style live TV in [ErsatzTV](https://ersatztv.org/): Disney Afternoon and Saturday-morning blocks, bumpers and idents"
+    status: Maintained
+    private: true
+    group: Home
+  - name: Trinitron CRT Pi
+    repo: ecliptik/240-MP
+    about: "[240-MP](https://github.com/anthonycaccese/240-MP) on a Pi driving a Sony Trinitron, including the original Pi B"
+    status: Maintained
+    group: Home
+
   - name: vcctrl
     repo: ecliptik/vcctrl
-    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM for old computers"
+    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM for old computers, driving a [USB4VC](https://github.com/dekuNukem/USB4VC) board"
     status: Active
     group: Tools
   - name: fluxland
