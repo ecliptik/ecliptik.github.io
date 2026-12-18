@@ -12,18 +12,18 @@ spotlight:
     site: https://ecliptik.github.io/flynn/
     image: /assets/images/portfolio/flynn.png
     alt: Flynn on System 7 with 256 colors, running Claude Code, neofetch and a BBS in three windows
-    text: "A Telnet and Finger client for classic 68k Macintoshes. VT100 and xterm emulation, so BBSes and tmux look right on System 6."
+    text: "A Telnet and [Finger](https://en.wikipedia.org/wiki/Finger_(protocol)) client for [classic 68k Macintoshes](https://en.wikipedia.org/wiki/Classic_Mac_OS). VT100 and xterm emulation, so BBSes and [tmux](https://github.com/tmux/tmux) look right on System 6."
   - name: fluxland
     repo: ecliptik/fluxland
     image: /assets/images/portfolio/fluxland.jpg
     alt: The fluxland root menu over a Great Wave wallpaper
-    text: "Fluxbox, but for Wayland. It reads your old Fluxbox config and styles as they are."
+    text: "[Fluxbox](http://fluxbox.org/), but for [Wayland](https://wayland.freedesktop.org/). It reads your old Fluxbox config and styles as they are."
   - name: Geomys
     repo: ecliptik/geomys
     site: https://ecliptik.github.io/geomys/
     image: /assets/images/portfolio/geomys.png
     alt: Geomys browsing the SDF gopher server on System 6
-    text: "A Gopher browser for classic Macintosh 68k systems. Runs on System 6 and 7; my 512Ke browses gopherspace with it."
+    text: "A [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser for [classic Macintosh 68k systems](https://en.wikipedia.org/wiki/Classic_Mac_OS). Runs on System 6 and 7; my [512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) browses gopherspace with it."
   - name: Machiya
     repo: machiya-kobo/machiya
     site: https://machiya-kobo.github.io/
@@ -34,12 +34,12 @@ spotlight:
     repo: ecliptik/doskutsu
     image: /assets/images/portfolio/doskutsu.png
     alt: The DOSKUTSU title screen
-    text: "A port of Cave Story to DOS using SDL. Plays on real 1990s PCs, tuned on a 486 and a Pentium OverDrive."
+    text: "A port of [Cave Story](https://en.wikipedia.org/wiki/Cave_Story) to [DOS](https://en.wikipedia.org/wiki/MS-DOS) using [SDL](https://www.libsdl.org/). Plays on real 1990s PCs, tuned on a 486 and a Pentium OverDrive."
   - name: vcctrl
     repo: ecliptik/vcctrl
     image: /assets/images/portfolio/vcctrl.jpg
     alt: The vcctrl web KVM showing a Macintosh 512Ke at the Finder
-    text: "A Raspberry Pi KVM for retro and modern computers that a person or an AI agent can drive. Claude uses it to test software on a real Macintosh 512Ke."
+    text: "A [Raspberry Pi](https://www.raspberrypi.com/) KVM for retro and modern computers that a person or an AI agent can drive. Claude uses it to test software on a real [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K)."
 
 ai:
   - name: Konbini
