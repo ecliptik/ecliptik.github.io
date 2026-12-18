@@ -1,6 +1,7 @@
 # Projects for /portfolio/. One list per table: ai (since 2026, built with
 # Claude Code) and artisanal (before 2026, hand-written).
-# Fields: name, repo (owner/name on GitHub, omit for private), site (URL),
+# Fields: name, repo (owner/name on GitHub, omit for private), repo_url (a
+# branch or other page in that repo, overrides the repo link), site (URL),
 # about (Markdown, one line), status (Active, Maintained, Archived or private),
 # note (shown after the status), group (heading on the grouped layout).
 
@@ -131,7 +132,7 @@ ai:
     private: true
     group: DOS
   - name: Links 386
-    about: "[Links 386 Pro](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in [js-dos](https://js-dos.com/)"
+    about: "[Links 386 CD](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in [js-dos](https://js-dos.com/), with a Safari audio fix"
     status: Active
     private: true
     group: DOS
@@ -198,6 +199,27 @@ ai:
     about: "Calorie tracking for iPhone and iPad"
     status: Active
     group: iPhone and Mac
+  - name: cs-ios
+    repo: ecliptik/cs-ios
+    about: "[Counter-Strike](https://en.wikipedia.org/wiki/Counter-Strike) betas on iPhone and iPad (bring your own game)"
+    status: Active
+    group: iPhone and Mac
+  - name: GZSelaco for macOS
+    repo: ecliptik/GZSelaco
+    repo_url: https://github.com/ecliptik/GZSelaco/tree/macos-arm64-public
+    about: "[GZSelaco](https://github.com/TheCockatrice/GZSelaco) native on Apple Silicon: Retina, fullscreen, Vulkan HDR"
+    status: Active
+    group: iPhone and Mac
+  - name: The Family Library
+    about: "Offline book check-out app for the kids, on iPad and iPhone"
+    status: Maintained
+    private: true
+    group: iPhone and Mac
+  - name: kirakira
+    about: "Offline [Pokémon TCG](https://www.pokemon.com/us/pokemon-tcg) collection tracker for iPad"
+    status: Maintained
+    private: true
+    group: iPhone and Mac
 
   - name: House model
     about: "3D webpage of our house, from tape-measure readings"
@@ -232,6 +254,11 @@ ai:
   - name: ErsatzTV channels
     about: "Retro live TV channels in [ErsatzTV](https://ersatztv.org/)"
     status: Maintained
+    private: true
+    group: Home workshop
+  - name: Python Lab
+    about: "Browser [Python](https://www.python.org/) lab for teaching the kids to code"
+    status: Active
     private: true
     group: Home workshop
   - name: Trinitron CRT Pi
@@ -305,7 +332,7 @@ artisanal:
     about: "[Tailscale](https://tailscale.com/) exit node as a VPN proxy"
     status: Archived
     group: Self-hosting
-  - name: tailscale-privacy-frontends
+  - name: privacy-frontends
     repo: ecliptik/tailscale-privacy-frontends
     about: "Privacy frontends over [Tailscale](https://tailscale.com/)"
     status: Archived
