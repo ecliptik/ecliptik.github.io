@@ -577,6 +577,16 @@ table {
     min-width: 18em;
 }
 
+.portfolio-contrib td:nth-child(3) {
+    white-space: normal;
+    width: auto;
+    min-width: 12em;
+}
+
+.portfolio-contrib td:nth-child(3) a {
+    white-space: nowrap;
+}
+
 .portfolio-note {
     opacity: 0.7;
     white-space: nowrap;

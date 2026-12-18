@@ -54,6 +54,8 @@ groups:
   Bots and music: "Small bots for [Slack](https://slack.com/) and [HipChat](https://en.wikipedia.org/wiki/HipChat), and a few music experiments."
   Cloud and ops: "Pieces of my DevOps work, from [Kubernetes](https://kubernetes.io/) and [Rancher](https://rancher.com/) to [Chef](https://www.chef.io/)."
   Retro and gadgets: "Odds and ends for [Raspberry Pis](https://www.raspberrypi.com/), keyboards, a [DevTerm](https://www.clockworkpi.com/devterm) and [SteamOS](https://store.steampowered.com/steamos), plus a CMS from 2004."
+  Built with AI agents: "Fixes and features I sent upstream to projects I use, built with [Claude Code](https://claude.com/claude-code)."
+  Hand-crafted: "Patches I wrote by hand for open source projects, mostly around [Docker](https://www.docker.com/), [Kubernetes](https://kubernetes.io/) and [SteamOS](https://store.steampowered.com/steamos)."
 
 ai:
   - name: Konbini
@@ -221,11 +223,6 @@ ai:
     status: Maintained
     private: true
     group: Tools
-  - name: Rainy 75
-    about: "[ZMK](https://zmk.dev/) keymap for a Rainy 75 Pro"
-    status: Maintained
-    private: true
-    group: Tools
 
 artisanal:
   - name: ecliptik.com
@@ -379,3 +376,72 @@ artisanal:
     about: "A 2004 [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle)) CMS"
     status: Archived
     group: Retro and gadgets
+
+# Upstream work. prs: "owner/repo#N"; a PR in the row's own repo shows as #N, others as repo#N.
+contributed:
+  - name: Snow
+    repo: twvd/snow
+    about: "Disk drive fix and HD20 external disk support for the [Macintosh](https://en.wikipedia.org/wiki/Macintosh_128K) emulator"
+    prs: [twvd/snow#405, twvd/snow#475]
+    status: Merged
+    group: Built with AI agents
+  - name: Rainy 75 ZMK
+    repo: scholzri/rainy75-zmk
+    about: "USB wake and reconnect fixes, RGB effects and an LED map fix for the [ZMK](https://zmk.dev/) firmware"
+    prs_link: https://github.com/scholzri/rainy75-zmk/pulls?q=is%3Apr+author%3Aecliptik+is%3Amerged
+    prs_label: 15 PRs
+    status: Merged
+    group: Built with AI agents
+  - name: Stephenson's Rocket
+    repo: steamos-community/stephensons-rocket
+    about: "[SteamOS](https://store.steampowered.com/steamos) installer builds: disk auto-select, xorriso, gen.sh"
+    prs: [steamos-community/stephensons-rocket#7, steamos-community/stephensons-rocket#8, steamos-community/stephensons-rocket#11, steamos-community/stephensons-rocket#12, steamos-community/stephensons-rocket#13, steamos-community/stephensons-rocket#17, steamos-community/stephensons-rocket#25, steamos-community/stephensons-rocket#26]
+    status: Merged
+    group: Hand-crafted
+  - name: Ansible docker module
+    repo: ansible/ansible-modules-core
+    about: "[Docker](https://www.docker.com/) memory and API version fixes for [Ansible](https://www.ansible.com/)"
+    prs: [ansible/ansible-modules-core#1767, ansible/ansible-modules-core#1830]
+    status: Merged
+    group: Hand-crafted
+  - name: confd
+    repo: kelseyhightower/confd
+    about: "[Rancher](https://rancher.com/) metadata docs and a [Redis](https://redis.io/) example"
+    prs: [kelseyhightower/confd#435, kelseyhightower/confd#440]
+    status: Merged
+    group: Hand-crafted
+  - name: Raspberry Pi Kubernetes
+    site: https://blog.hypriot.com/
+    about: "[Kubernetes](https://kubernetes.io/) on the [Raspberry Pi](https://www.raspberrypi.com/): a kernel cgroup fix and guide updates"
+    prs: [DieterReuter/image-builder-rpi64#41, hypriot/blog#63, hypriot/blog#72]
+    status: Merged
+    group: Hand-crafted
+  - name: sbp_packer
+    repo: schubergphilis/sbp_packer
+    about: "[Chef](https://www.chef.io/) cookbook for [Packer](https://www.packer.io/): download fix and version selection"
+    prs: [schubergphilis/sbp_packer#10, schubergphilis/sbp_packer#11, schubergphilis/sbp_packer#13]
+    status: Merged
+    group: Hand-crafted
+  - name: Nukkit
+    repo: CloudburstMC/Nukkit
+    about: "[Docker](https://www.docker.com/) setup for the [Minecraft](https://www.minecraft.net/) server"
+    prs: [CloudburstMC/Nukkit#413]
+    status: Merged
+    group: Hand-crafted
+  - name: Goldfish
+    repo: Caiyeon/goldfish
+    about: "Docker Compose setup for the [Vault](https://www.vaultproject.io/) UI"
+    prs: [Caiyeon/goldfish#87]
+    status: Merged
+    group: Hand-crafted
+  - name: qmk-combos
+    repo: qmk-combos/combos
+    about: "[Kubernetes](https://kubernetes.io/) command combos for [QMK](https://qmk.fm/) keyboards"
+    prs: [qmk-combos/combos#1]
+    status: Merged
+    group: Hand-crafted
+  - name: Dockerfiles for other projects
+    about: "[Docker](https://www.docker.com/) images and multi-stage builds for other open source projects"
+    prs: [freedomotic/freedomotic#444, quokkaproject/quokka#671, iamtrask/PySonar#60, openebs-archive/maya#119, mesaugat/express-api-es6-starter#11, UniversityOfHelsinkiCS/labtool#702, CodeForFoco/fd-servicedirectory#34, anantdgoel/ProjectFib#18, anantdgoel/ProjectFib#25, piotrmurach/github_cli#20]
+    status: Merged
+    group: Hand-crafted
