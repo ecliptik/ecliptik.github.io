@@ -116,9 +116,9 @@ ai:
     status: Archived
     group: DOS
   - name: dinspect
+    repo: ecliptik/dinspect
     about: "DOS system info, a [dosfetch](https://github.com/leahneukirchen/dosfetch) port"
     status: Active
-    private: true
     group: DOS
   - name: g2k
     about: "Boot setup for a Pentium DOS test rig"
@@ -126,12 +126,12 @@ ai:
     private: true
     group: DOS
   - name: retroweb
-    about: "The 2002 ecliptik.com, served to [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator) on my Gateway 2000"
+    about: "The 2002 ecliptik.com for [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator) on my Gateway 2000"
     status: Maintained
     private: true
     group: DOS
   - name: Links 386
-    about: "[Links 386 Pro](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in the browser with [js-dos](https://js-dos.com/)"
+    about: "[Links 386 Pro](https://en.wikipedia.org/wiki/Links_386_Pro) from my own disc, in [js-dos](https://js-dos.com/)"
     status: Active
     private: true
     group: DOS
@@ -200,22 +200,22 @@ ai:
     group: iPhone and Mac
 
   - name: House model
-    about: "3D webpage of our house, built from tape-measure readings"
+    about: "3D webpage of our house, from tape-measure readings"
     status: Maintained
     private: true
     group: Home workshop
   - name: Water meter
-    about: "Whole-house water monitor: a [Pro Mini](https://docs.arduino.cc/retired/boards/arduino-pro-mini/) on two AAs reads the meter over [LoRa](https://en.wikipedia.org/wiki/LoRa)"
+    about: "Water meter reader: a [Pro Mini](https://docs.arduino.cc/retired/boards/arduino-pro-mini/) on two AAs, over [LoRa](https://en.wikipedia.org/wiki/LoRa)"
     status: Active
     private: true
     group: Home workshop
   - name: denki
-    about: "Home energy dashboard: rooftop solar against grid use, with a solar forecast"
+    about: "Home energy dashboard: rooftop solar against grid use"
     status: Maintained
     private: true
     group: Home workshop
-  - name: Home Assistant TP-Link fix
-    about: "Custom [Home Assistant](https://www.home-assistant.io/) integration that brings [Kasa](https://www.kasasmart.com/) HS200 switches back on their new firmware"
+  - name: HA TP-Link fix
+    about: "Brings [Kasa](https://www.kasasmart.com/) HS200 switches back to [Home Assistant](https://www.home-assistant.io/)"
     status: Active
     private: true
     group: Home workshop
@@ -225,24 +225,24 @@ ai:
     private: true
     group: Home workshop
   - name: genkan
-    about: "Front-door status page for my home server: hosts, jobs, backups and alerts"
+    about: "Front-door status page for my home server"
     status: Active
     private: true
     group: Home workshop
   - name: ErsatzTV channels
-    about: "Cable-style live TV in [ErsatzTV](https://ersatztv.org/): Disney Afternoon and Saturday-morning blocks, bumpers and idents"
+    about: "Retro live TV channels in [ErsatzTV](https://ersatztv.org/)"
     status: Maintained
     private: true
     group: Home workshop
   - name: Trinitron CRT Pi
     repo: ecliptik/240-MP
-    about: "[240-MP](https://github.com/anthonycaccese/240-MP) on a Pi driving a Sony Trinitron, including the original Pi B"
+    about: "[240-MP](https://github.com/anthonycaccese/240-MP) on a Sony Trinitron, down to the original Pi B"
     status: Maintained
     group: Home workshop
 
   - name: vcctrl
     repo: ecliptik/vcctrl
-    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM for old computers, driving a [USB4VC](https://github.com/dekuNukem/USB4VC) board"
+    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM for old computers, with [USB4VC](https://github.com/dekuNukem/USB4VC)"
     status: Active
     group: Tools
   - name: fluxland
