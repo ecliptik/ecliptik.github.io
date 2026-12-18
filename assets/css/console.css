@@ -543,9 +543,9 @@ table {
 
 .spotlight-item img {
     width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: top;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: var(--accent-bg);
 }
 
 .spotlight-item h3 {
