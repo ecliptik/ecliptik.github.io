@@ -1,6 +1,10 @@
 {%- assign groups = include.projects | group_by: "group" %}
 {%- for g in groups %}
 <h3>{{ g.name }}</h3>
+{%- assign blurb = site.data.portfolio.groups[g.name] %}
+{%- if blurb %}
+<p class="portfolio-group">{{ blurb | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+{%- endif %}
 <ul class="portfolio-list">
 {%- for p in g.items %}
 <li>{% if p.repo %}<a href="https://github.com/{{ p.repo }}"><strong>{{ p.name }}</strong></a>{% else %}<strong>{{ p.name }}</strong>{% endif %} - {{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.site %} · <a href="{{ p.site }}">website</a>{% endif %} · <em>{{ p.status }}{% if p.note %}, {{ p.note }}{% endif %}</em></li>
