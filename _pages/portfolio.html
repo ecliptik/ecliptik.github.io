@@ -1,13 +1,16 @@
 ---
 layout: default
 title: portfolio
-description: Projects by Micheal Waltz, built with AI since 2026 and written by hand before
+description: Things Micheal Waltz has built, written by hand before 2026 and with Claude Code since
 permalink: /portfolio/
 ---
-{% include portfolio-intro.html %}
+<p>Things I've built over the years. The older stuff I wrote by hand, and the newer stuff I built with <a href="https://claude.com/claude-code">Claude Code</a>.</p>
+
+<h2 id="spotlight">Spotlight</h2>
+{% include portfolio-spotlight.html %}
 
 <h2 id="ai">AI</h2>
-{% include portfolio-table.html projects=site.data.portfolio.ai dir="ai" %}
+{% include portfolio-list.html projects=site.data.portfolio.ai %}
 
 <h2 id="artisanal">Artisanal</h2>
-{% include portfolio-table.html projects=site.data.portfolio.artisanal dir="artisanal" %}
+{% include portfolio-list.html projects=site.data.portfolio.artisanal %}

@@ -1,0 +1,10 @@
+<div class="portfolio-spotlight">
+{%- for p in site.data.portfolio.spotlight %}
+<div class="spotlight-item">
+<a href="https://github.com/{{ p.repo }}"><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy"></a>
+<h3>{{ p.name }}</h3>
+<p>{{ p.text }}</p>
+<p><a href="https://github.com/{{ p.repo }}">github</a>{% if p.site %} · <a href="{{ p.site }}">website</a>{% endif %}</p>
+</div>
+{%- endfor %}
+</div>

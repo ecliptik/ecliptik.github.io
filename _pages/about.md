@@ -8,7 +8,7 @@ tags: cloud aws gcp kubernetes devops terraform linux python bash ruby jenkins g
 
 Experienced DevOps Engineer and Technical Account Manager with 20+ years experience working in [Educational Institutions](https://www.ucsd.edu), [Fortune 500](https://www.qualcomm.com), [Startups](https://www.demandbase.com), [Cloud Computing](https://aws.amazon.com), and [Recommerce](https://www.therealreal.com).
 
-My projects, hand-written and AI-built, are on the [portfolio](/portfolio/) page.
+Things I've built are on my [portfolio](/portfolio/).
 
 ## Interests
 

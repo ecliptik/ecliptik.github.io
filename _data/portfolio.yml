@@ -4,6 +4,43 @@
 # about (Markdown, one line), status (Active, Maintained, Archived or private),
 # note (shown after the status), group (heading on the grouped layout).
 
+# Spotlight at the top of /portfolio/, in this order. Images are screenshots
+# already published in each project's repo, site or a post here.
+spotlight:
+  - name: Flynn
+    repo: ecliptik/flynn
+    site: https://ecliptik.github.io/flynn/
+    image: /assets/images/portfolio/flynn.png
+    alt: Flynn on a Macintosh Plus, logged in to a BBS
+    text: "A Telnet and Finger client for classic 68k Macs like the Macintosh Plus. It does VT100 and xterm emulation, so BBSes and tmux look right on System 6."
+  - name: fluxland
+    repo: ecliptik/fluxland
+    image: /assets/images/portfolio/fluxland.jpg
+    alt: The fluxland root menu over a Great Wave wallpaper
+    text: "Fluxbox rebuilt as a Wayland compositor. It reads Fluxbox config files and styles, so an old Fluxbox setup works on a modern Linux desktop."
+  - name: Geomys
+    repo: ecliptik/geomys
+    site: https://ecliptik.github.io/geomys/
+    image: /assets/images/portfolio/geomys.png
+    alt: Geomys browsing the SDF gopher server on System 6
+    text: "A Gopher browser for classic 68k Macs. It runs on System 6 and System 7, so my Macintosh 512Ke can browse gopherspace."
+  - name: Machiya
+    repo: machiya-kobo/machiya
+    site: https://machiya-kobo.github.io/
+    image: /assets/images/portfolio/machiya.jpg
+    alt: Shiori, the Machiya search app, with web results and saved pages together
+    text: "Small self-hosted apps for finding what I've already read. Shiori searches my saved pages and the web together, and the other apps work from my Obsidian vault."
+  - name: doskutsu
+    repo: ecliptik/doskutsu
+    image: /assets/images/portfolio/doskutsu.png
+    alt: The DOSKUTSU title screen
+    text: "Cave Story ported to MS-DOS with SDL. It plays on real 1990s Pentium PCs, not just in an emulator."
+  - name: vcctrl
+    repo: ecliptik/vcctrl
+    image: /assets/images/portfolio/vcctrl.jpg
+    alt: The vcctrl web KVM showing a Macintosh 512Ke at the Finder
+    text: "A Raspberry Pi KVM for old computers that I or an AI agent can drive. It sees the screen and types and clicks, so Claude can test software on a real Macintosh 512Ke."
+
 ai:
   - name: Konbini
     repo: machiya-kobo/konbini
