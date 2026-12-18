@@ -11,7 +11,7 @@ spotlight:
     repo: ecliptik/flynn
     site: https://ecliptik.github.io/flynn/
     image: /assets/images/portfolio/flynn.png
-    alt: Flynn on a Macintosh Plus, logged in to a BBS
+    alt: Flynn on System 7 with 256 colors, running Claude Code, neofetch and a BBS in three windows
     text: "A Telnet and Finger client for classic 68k Macintoshes. VT100 and xterm emulation, so BBSes and tmux look right on System 6."
   - name: fluxland
     repo: ecliptik/fluxland
