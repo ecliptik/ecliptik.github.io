@@ -525,10 +525,6 @@ table {
     font-size: var(--global-font-size);
 }
 
-.portfolio-toc a {
-    margin-right: 1.5ch;
-}
-
 .portfolio-spotlight {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
@@ -550,6 +546,10 @@ table {
 
 .spotlight-item h3 {
     margin: calc(var(--global-space) / 2) 0 0 0;
+}
+
+.spotlight-item h3::before {
+    content: none;
 }
 
 .spotlight-item p {
