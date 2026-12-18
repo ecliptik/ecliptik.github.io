@@ -64,7 +64,7 @@
     --status-active: #9ece6a;
     --status-maintained: #7dcfff;
     --status-archived: #9aa2cc;
-    --status-merged: #bb9af7;
+    --status-merged: #ff79c6;
     --status-open: #ff9e64;
     --text: #c0caf5;
     --text-light: #a9b1d6;
@@ -96,7 +96,7 @@
     --status-active: #3f5a28;
     --status-maintained: #005a7a;
     --status-archived: #4f5884;
-    --status-merged: #6a2fc0;
+    --status-merged: #b4005a;
     --status-open: #8f3f00;
     --text: #3760bf;
     --text-light: #4c5e94;
@@ -144,7 +144,7 @@
         --status-active: #3f5a28;
         --status-maintained: #005a7a;
         --status-archived: #4f5884;
-        --status-merged: #6a2fc0;
+        --status-merged: #b4005a;
         --status-open: #8f3f00;
         --text: #3760bf;
         --text-light: #4c5e94;
