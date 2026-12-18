@@ -564,14 +564,23 @@ table {
 }
 
 .portfolio-table {
-    table-layout: fixed;
-    min-width: 44em;
+    min-width: 40em;
 }
 
-.portfolio-table .col-name { width: 22%; }
-.portfolio-table .col-about { width: 40%; }
-.portfolio-table .col-github { width: 26%; }
-.portfolio-table .col-status { width: 12%; }
+.portfolio-table th:not(:nth-child(2)),
+.portfolio-table td:not(:nth-child(2)) {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.portfolio-table td:nth-child(2) {
+    min-width: 18em;
+}
+
+.portfolio-note {
+    opacity: 0.7;
+    white-space: nowrap;
+}
 
 table td, table th {
     vertical-align: top;

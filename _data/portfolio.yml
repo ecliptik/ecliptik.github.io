@@ -114,11 +114,13 @@ ai:
     group: DOS
   - name: dinspect
     about: "DOS system info, a [dosfetch](https://github.com/leahneukirchen/dosfetch) port"
-    status: private
+    status: Active
+    private: true
     group: DOS
   - name: g2k
     about: "Boot setup for a Pentium DOS test rig"
-    status: private
+    status: Maintained
+    private: true
     group: DOS
 
   - name: Flynn
@@ -201,23 +203,28 @@ ai:
     group: Tools
   - name: ekirtsc
     about: "[Counter-Strike](https://en.wikipedia.org/wiki/Counter-Strike) beta servers for Linux and BSD"
-    status: private
+    status: Active
+    private: true
     group: Tools
   - name: Agent Workshop
     about: "Message bus for coding agents"
-    status: private
+    status: Active
+    private: true
     group: Tools
   - name: Techō
     about: "Where I answer and approve agent requests"
-    status: private
+    status: Active
+    private: true
     group: Tools
   - name: Webtoons Shelf
     about: "Offline [webtoon](https://www.webtoons.com/) library for iPads and [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator)"
-    status: private
+    status: Maintained
+    private: true
     group: Tools
   - name: Rainy 75
     about: "[ZMK](https://zmk.dev/) keymap for a Rainy 75 Pro"
-    status: private
+    status: Maintained
+    private: true
     group: Tools
 
 artisanal:
@@ -229,7 +236,8 @@ artisanal:
     group: Site and homelab
   - name: homelab
     about: "[Docker](https://www.docker.com/) stacks for my home server"
-    status: private
+    status: Active
+    private: true
     note: AI-assisted since 2026
     group: Site and homelab
   - name: dockerfiles
