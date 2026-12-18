@@ -438,13 +438,13 @@ artisanal:
 contributed:
   - name: Snow
     repo: twvd/snow
-    about: "Disk drive fix and HD20 external disk support for the [Macintosh](https://en.wikipedia.org/wiki/Macintosh_128K) emulator"
+    about: "Disk drive fix and HD20 support for the [Macintosh](https://en.wikipedia.org/wiki/Macintosh_128K) emulator"
     prs: [twvd/snow#405, twvd/snow#475]
     status: Merged
     group: Built with AI agents
   - name: Rainy 75 ZMK
     repo: scholzri/rainy75-zmk
-    about: "USB wake and reconnect fixes, RGB effects and an LED map fix for the [ZMK](https://zmk.dev/) firmware"
+    about: "USB wake, reconnect and LED map fixes, RGB effects for [ZMK](https://zmk.dev/)"
     prs_link: https://github.com/scholzri/rainy75-zmk/pulls?q=is%3Apr+author%3Aecliptik+is%3Amerged
     prs_label: 15 PRs
     status: Merged
@@ -469,13 +469,13 @@ contributed:
     group: Hand-crafted
   - name: Raspberry Pi Kubernetes
     site: https://blog.hypriot.com/
-    about: "[Kubernetes](https://kubernetes.io/) on the [Raspberry Pi](https://www.raspberrypi.com/): a kernel cgroup fix and guide updates"
+    about: "[Kubernetes](https://kubernetes.io/) on the [Pi](https://www.raspberrypi.com/): kernel cgroup fix, guide updates"
     prs: [DieterReuter/image-builder-rpi64#41, hypriot/blog#63, hypriot/blog#72]
     status: Merged
     group: Hand-crafted
   - name: sbp_packer
     repo: schubergphilis/sbp_packer
-    about: "[Chef](https://www.chef.io/) cookbook for [Packer](https://www.packer.io/): download fix and version selection"
+    about: "[Packer](https://www.packer.io/) [Chef](https://www.chef.io/) cookbook: download fix, version selection"
     prs: [schubergphilis/sbp_packer#10, schubergphilis/sbp_packer#11, schubergphilis/sbp_packer#13]
     status: Merged
     group: Hand-crafted
@@ -498,7 +498,8 @@ contributed:
     status: Merged
     group: Hand-crafted
   - name: Dockerfiles for other projects
-    about: "[Docker](https://www.docker.com/) images and multi-stage builds for other open source projects"
-    prs: [freedomotic/freedomotic#444, quokkaproject/quokka#671, iamtrask/PySonar#60, openebs-archive/maya#119, mesaugat/express-api-es6-starter#11, UniversityOfHelsinkiCS/labtool#702, CodeForFoco/fd-servicedirectory#34, anantdgoel/ProjectFib#18, anantdgoel/ProjectFib#25, piotrmurach/github_cli#20]
+    about: "[Docker](https://www.docker.com/) images and multi-stage builds for other projects"
+    prs_link: "https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aecliptik%20Dockerfile%20OR%20docker%20repo%3Afreedomotic/freedomotic%20repo%3Aquokkaproject/quokka%20repo%3Aiamtrask/PySonar%20repo%3Aopenebs-archive/maya%20repo%3Amesaugat/express-api-es6-starter%20repo%3AUniversityOfHelsinkiCS/labtool%20repo%3ACodeForFoco/fd-servicedirectory%20repo%3Aanantdgoel/ProjectFib%20repo%3Apiotrmurach/github_cli&type=pullrequests"
+    prs_label: 10 PRs
     status: Merged
     group: Hand-crafted

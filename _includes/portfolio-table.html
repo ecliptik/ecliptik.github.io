@@ -20,11 +20,11 @@
 {%- for p in g.items %}
     {%- if p.site %}{% assign link = p.site %}{% elsif p.repo %}{% capture link %}https://github.com/{{ p.repo }}{% endcapture %}{% else %}{% assign link = nil %}{% endif %}
     {%- capture about_text %}{{ p.about | markdownify | strip_html | strip }}{% if p.note %} · {{ p.note }}{% endif %}{% endcapture %}
-    {%- if p.repo %}{% assign source = p.repo %}{% elsif p.private %}{% assign source = "private repo" %}{% else %}{% assign source = "" %}{% endif %}
+    {%- if p.repo %}{% assign source = p.repo | remove_first: "ecliptik/" %}{% elsif p.private %}{% assign source = "private repo" %}{% else %}{% assign source = "" %}{% endif %}
     <tr>
       <td style="text-align: left" title="{{ p.name | escape }}">{% if link %}<a href="{{ link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</td>
       <td style="text-align: left" title="{{ about_text | strip | escape }}">{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.note %} <span class="portfolio-note">· {{ p.note }}</span>{% endif %}</td>
-      <td style="text-align: left" title="{{ source | escape }}">{% if p.repo %}<a href="https://github.com/{{ p.repo }}">{{ p.repo }}</a>{% elsif p.private %}<span class="portfolio-note">private repo</span>{% endif %}</td>
+      <td style="text-align: left" title="{{ source | escape }}">{% if p.repo %}<a href="https://github.com/{{ p.repo }}">{{ source }}</a>{% elsif p.private %}<span class="portfolio-note">private repo</span>{% endif %}</td>
       <td style="text-align: left" title="{{ p.status | escape }}">{{ p.status }}</td>
     </tr>
 {%- endfor %}

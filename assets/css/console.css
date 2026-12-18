@@ -585,7 +585,7 @@ table {
 }
 
 .portfolio-table col.col-name { width: 21ch; }
-.portfolio-table col.col-source { width: 30ch; }
+.portfolio-table col.col-source { width: 22ch; }
 .portfolio-table col.col-upstream { width: 30ch; }
 .portfolio-table col.col-status { width: 12ch; }
 
