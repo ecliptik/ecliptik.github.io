@@ -615,9 +615,72 @@ table {
     white-space: nowrap;
 }
 
-@media only screen and (max-width: 850px) {
+@media only screen and (min-width: 701px) and (max-width: 850px) {
     .portfolio-table {
         min-width: 88ch;
+    }
+}
+
+/* Phones: no table look. Each row is a compact block: Name with the Status
+   at the right, then About (or Contribution) wrapping freely, then Source
+   Code (or the upstream PRs) in small type. Same markup as desktop; the
+   header row is hidden and the stripes stay as the row divider. */
+@media only screen and (max-width: 700px) {
+    /* One card per row: no need to stretch them all to the tallest. */
+    .portfolio-spotlight {
+        grid-auto-rows: auto;
+    }
+
+    .portfolio-table-wrap {
+        overflow-x: visible;
+    }
+
+    .portfolio-table {
+        display: block;
+        table-layout: auto;
+        min-width: 0;
+        border-top: 1px solid var(--text);
+    }
+
+    .portfolio-table colgroup,
+    .portfolio-table thead {
+        display: none;
+    }
+
+    .portfolio-table tbody {
+        display: block;
+    }
+
+    .portfolio-table tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+            "name status"
+            "about about"
+            "source source";
+        column-gap: 2ch;
+        padding: calc(var(--global-space) / 2);
+        border-bottom: 1px solid var(--text);
+    }
+
+    .portfolio-table td {
+        display: block;
+        border: none;
+        padding: 0;
+        line-height: 1.45;
+    }
+
+    .portfolio-table td:nth-child(1) { grid-area: name; font-weight: bold; }
+    .portfolio-table td:nth-child(2) { grid-area: about; }
+    .portfolio-table td:nth-child(3) { grid-area: source; font-size: 0.85em; }
+    .portfolio-table td:nth-child(4) { grid-area: status; text-align: right !important; }
+
+    .portfolio-table td:nth-child(3):empty {
+        display: none;
+    }
+
+    .portfolio-contrib td:nth-child(3) a {
+        white-space: normal;
     }
 }
 
@@ -1247,6 +1310,9 @@ figure>figcaption::selection {
         justify-content: flex-start;
         margin: 0;
         padding: 0;
+        /* Six entries no longer fit one line on a phone: wrap, don't scroll. */
+        flex-wrap: wrap;
+        row-gap: 0.75em;
     }
 
     .terminal-menu ul {
