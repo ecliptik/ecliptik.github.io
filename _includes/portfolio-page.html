@@ -1,0 +1,15 @@
+{%- capture portfolio_body %}
+<h2 id="spotlight">Spotlight</h2>
+{% include portfolio-spotlight.html %}
+
+<h2 id="ai">Built Agentically with AI</h2>
+{% include portfolio-{{ include.style }}.html projects=site.data.portfolio.ai %}
+
+<h2 id="artisanal">Hand-crafted and artisanal</h2>
+{% include portfolio-{{ include.style }}.html projects=site.data.portfolio.artisanal %}
+{%- endcapture %}
+<p>Things I've built over the years. The older stuff I wrote by hand, and the newer stuff I built with <a href="https://claude.com/claude-code">Claude Code</a>.</p>
+
+{% include toc.html html=portfolio_body title="Projects" class="toc__list" item_class="toc__sublist" h_min=2 h_max=2 %}
+
+{{ portfolio_body }}
