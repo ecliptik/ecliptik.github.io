@@ -1,0 +1,13 @@
+<p class="portfolio-cmd"><span class="prompt-arrow">➜</span> ls -l ~/portfolio/{{ include.dir }}/</p>
+<div class="table-scroll">
+<table class="portfolio-ls">
+{%- for p in include.projects %}
+<tr>
+<td>{% if p.repo %}drwxr-xr-x{% else %}drwx------{% endif %}</td>
+<td>{{ p.status | downcase }}</td>
+<td>{% if p.repo %}<a href="https://github.com/{{ p.repo }}">{{ p.name }}/</a>{% else %}{{ p.name }}/{% endif %}</td>
+<td>{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.site %} <a href="{{ p.site }}">[site]</a>{% endif %}{% if p.note %} <span class="portfolio-note">({{ p.note }})</span>{% endif %}</td>
+</tr>
+{%- endfor %}
+</table>
+</div>

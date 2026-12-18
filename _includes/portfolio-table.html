@@ -1,0 +1,16 @@
+<div class="table-scroll">
+<table class="portfolio-table">
+<thead><tr><th>Name</th><th>About</th><th>GitHub</th><th>Site</th><th>Status</th></tr></thead>
+<tbody>
+{%- for p in include.projects %}
+<tr>
+<td>{{ p.name }}</td>
+<td>{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td>
+<td>{% if p.repo %}<a href="https://github.com/{{ p.repo }}">github</a>{% endif %}</td>
+<td>{% if p.site %}<a href="{{ p.site }}">site</a>{% endif %}</td>
+<td>{{ p.status }}{% if p.note %} <span class="portfolio-note">({{ p.note }})</span>{% endif %}</td>
+</tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>

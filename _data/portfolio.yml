@@ -1,0 +1,322 @@
+# Projects for /portfolio/. One list per table: ai (since 2026, built with
+# Claude Code) and artisanal (before 2026, hand-written).
+# Fields: name, repo (owner/name on GitHub, omit for private), site (URL),
+# about (Markdown, one line), status (Active, Maintained, Archived or private),
+# note (shown after the status), group (heading on the grouped layout).
+
+ai:
+  - name: Konbini
+    repo: machiya-kobo/konbini
+    site: https://machiya-kobo.github.io/
+    about: "The project board for Machiya: turns [Obsidian](https://obsidian.md) notes into a kanban board"
+    status: Active
+    group: Machiya
+  - name: Kura
+    repo: machiya-kobo/kura
+    site: https://machiya-kobo.github.io/
+    about: "The notes app for Machiya: an [Obsidian](https://obsidian.md) vault with working links and full-text search"
+    status: Active
+    group: Machiya
+  - name: Niwa
+    repo: machiya-kobo/niwa
+    site: https://machiya-kobo.github.io/
+    about: "The digital garden for Machiya: publishes chosen notes to the Web, [Gemini](https://geminiprotocol.net/) and [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol))"
+    status: Active
+    group: Machiya
+  - name: Shiori
+    repo: machiya-kobo/shiori
+    site: https://machiya-kobo.github.io/
+    about: "The search app for Machiya: [Hister](https://github.com/asciimoo/nogon), [SearXNG](https://github.com/searxng/searxng) and other sources in one search"
+    status: Active
+    group: Machiya
+  - name: Machiya
+    repo: machiya-kobo/machiya
+    site: https://machiya-kobo.github.io/
+    about: "Small self-hosted apps for finding what you've read: pages, the web, notes and code"
+    status: Active
+    group: Machiya
+
+  - name: doskutsu
+    repo: ecliptik/doskutsu
+    about: "A port of [Cave Story](https://en.wikipedia.org/wiki/Cave_Story) to [DOS](https://en.wikipedia.org/wiki/MS-DOS) using [SDL](https://www.libsdl.org/)"
+    status: Active
+    group: DOS
+  - name: DOSAGS
+    repo: ecliptik/dosags
+    about: "A DOS port of [Adventure Game Studio](https://www.adventuregamestudio.co.uk/)"
+    status: Active
+    group: DOS
+  - name: sdl-dos-ports
+    repo: ecliptik/sdl-dos-ports
+    about: "Hub for porting [SDL](https://www.libsdl.org/) games to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)"
+    status: Active
+    group: DOS
+  - name: dossage
+    repo: ecliptik/dossage
+    about: "A port of [Passage](https://en.wikipedia.org/wiki/Passage_(video_game)) to DOS using [SDL](https://www.libsdl.org/)"
+    status: Maintained
+    group: DOS
+  - name: vellm
+    repo: ecliptik/vellm
+    about: "A port of [llama2.c](https://github.com/karpathy/llama2.c) to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)"
+    status: Archived
+    group: DOS
+  - name: dinspect
+    about: "A DOS system inventory tool, a port of [dosfetch](https://github.com/leahneukirchen/dosfetch)"
+    status: private
+    group: DOS
+  - name: g2k
+    about: "Boot configuration for a Pentium DOS test rig, driven headless"
+    status: private
+    group: DOS
+
+  - name: Flynn
+    repo: ecliptik/flynn
+    site: https://ecliptik.github.io/flynn/
+    about: "A Telnet and [Finger](https://en.wikipedia.org/wiki/Finger_(protocol)) client for [classic 68k Macintoshes](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: Geomys
+    repo: ecliptik/geomys
+    site: https://ecliptik.github.io/geomys/
+    about: "A [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser for [classic 68k Macintoshes](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: Topica
+    repo: ecliptik/topica
+    about: "A [Markdown](https://daringfireball.net/projects/markdown/) writer for [classic Macintosh](https://en.wikipedia.org/wiki/Classic_Mac_OS)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: talkip
+    repo: ecliptik/talkip
+    about: "TCP/IP for the [Macintosh 512Ke](https://en.wikipedia.org/wiki/Macintosh_512K) over [LocalTalk](https://en.wikipedia.org/wiki/LocalTalk) (MacIP)"
+    status: Maintained
+    group: Classic Macintosh
+  - name: daynaport-68000-fix
+    repo: ecliptik/daynaport-68000-fix
+    about: "Fix for the DaynaPORT SCSI/Link driver's address error on 68000 Macs"
+    status: Maintained
+    group: Classic Macintosh
+
+  - name: ioq3-haiku
+    repo: ecliptik/ioq3-haiku
+    about: "[Quake 3](https://ioquake3.org/) for [Haiku](https://www.haiku-os.org/)"
+    status: Active
+    group: Haiku
+  - name: geomys-haiku
+    repo: ecliptik/geomys-haiku
+    about: "Geomys, but for [Haiku](https://www.haiku-os.org/) and [BeOS](https://en.wikipedia.org/wiki/BeOS)"
+    status: Active
+    note: code not on GitHub yet
+    group: Haiku
+  - name: psdoom-plus
+    repo: ecliptik/psdoom-plus
+    about: "A remake of [psDooM](https://psdoom.sourceforge.net/), the Doom process manager, for Linux, BSD and [Haiku](https://www.haiku-os.org/)"
+    status: Maintained
+    group: Haiku
+
+  - name: Hi-MD
+    repo: ecliptik/hi-md
+    site: https://ecliptik.github.io/hi-md/
+    about: "A music player for iPhone and Mac, for [Navidrome](https://www.navidrome.org/) and other [Subsonic](https://www.subsonic.org/) servers"
+    status: Active
+    group: iPhone and Mac
+  - name: Onigiri
+    repo: ecliptik/onigiri
+    site: https://ecliptik.github.io/onigiri/
+    about: "Calorie tracking and goal setting for iPhone and iPad"
+    status: Active
+    group: iPhone and Mac
+
+  - name: vcctrl
+    repo: ecliptik/vcctrl
+    about: "[Raspberry Pi](https://www.raspberrypi.com/) KVM and AI agent control for modern and retro computers"
+    status: Active
+    group: Tools
+  - name: fluxland
+    repo: ecliptik/fluxland
+    about: "[Fluxbox](http://fluxbox.org/), but for [Wayland](https://wayland.freedesktop.org/)"
+    status: Maintained
+    group: Tools
+  - name: muxscribe
+    repo: ecliptik/muxscribe
+    about: "A [tmux](https://github.com/tmux/tmux) plugin that turns terminal activity into development logs"
+    status: Archived
+    group: Tools
+  - name: ruby-gopher
+    repo: ecliptik/ruby-gopher
+    about: "A [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) server written in [Ruby](https://www.ruby-lang.org/)"
+    status: Archived
+    group: Tools
+  - name: ekirtsc
+    about: "[Counter-Strike](https://en.wikipedia.org/wiki/Counter-Strike) beta servers on 64-bit Linux, [FreeBSD](https://www.freebsd.org/) and [OpenBSD](https://www.openbsd.org/)"
+    status: private
+    group: Tools
+  - name: Agent Workshop
+    about: "A self-hosted message bus for a team of coding agents"
+    status: private
+    group: Tools
+  - name: Techō
+    about: "A private room for answering the agents' questions and approving their requests"
+    status: private
+    group: Tools
+  - name: Webtoons Shelf
+    about: "A home server that keeps a [webtoon](https://www.webtoons.com/) library for iPads and [Netscape 4](https://en.wikipedia.org/wiki/Netscape_Communicator)"
+    status: private
+    group: Tools
+  - name: Rainy 75
+    about: "[ZMK](https://zmk.dev/) firmware and keymap for a Wobkey Rainy 75 Pro keyboard"
+    status: private
+    group: Tools
+
+artisanal:
+  - name: ecliptik.com
+    repo: ecliptik/ecliptik.github.io
+    about: "This site, from 2004 to today, built with [Jekyll](https://jekyllrb.com/)"
+    status: Active
+    note: AI-assisted since 2026
+    group: Site and homelab
+  - name: homelab
+    about: "[Docker](https://www.docker.com/) stacks and config for my home server"
+    status: private
+    note: AI-assisted since 2026
+    group: Site and homelab
+  - name: dockerfiles
+    repo: ecliptik/dockerfiles
+    about: "A collection of [Dockerfiles](https://docs.docker.com/reference/dockerfile/)"
+    status: Archived
+    group: Site and homelab
+
+  - name: tailscale-proxy
+    repo: ecliptik/tailscale-proxy
+    about: "A [Tailscale](https://tailscale.com/) exit node as a VPN proxy"
+    status: Archived
+    group: Self-hosting
+  - name: tailscale-privacy-frontends
+    repo: ecliptik/tailscale-privacy-frontends
+    about: "Privacy-friendly frontends with [Tailscale](https://tailscale.com/)"
+    status: Archived
+    group: Self-hosting
+  - name: docker-openvpn
+    repo: ecliptik/docker-openvpn
+    about: "[OpenVPN](https://openvpn.net/), [Transmission](https://transmissionbt.com/) and an [nginx](https://nginx.org/) proxy in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: docker-minecraft
+    repo: ecliptik/docker-minecraft
+    about: "[Minecraft](https://www.minecraft.net/) server in Docker"
+    status: Archived
+    group: Self-hosting
+  - name: doomsday
+    repo: ecliptik/doomsday
+    about: "Docker setup for the [Doomsday Engine](https://dengine.net/)"
+    status: Archived
+    group: Self-hosting
+  - name: tor-relay
+    repo: ecliptik/tor-relay
+    about: "A [Tor](https://www.torproject.org/) relay in a Docker container"
+    status: Archived
+    group: Self-hosting
+  - name: squid-proxy
+    repo: ecliptik/squid-proxy
+    about: "A [Squid](https://www.squid-cache.org/) transparent proxy in a Docker container"
+    status: Archived
+    group: Self-hosting
+  - name: tcpwrapper-update
+    repo: ecliptik/tcpwrapper-update
+    about: "Ruby service that keeps a [TCP Wrappers](https://en.wikipedia.org/wiki/TCP_Wrappers) hosts.allow up to date"
+    status: Archived
+    group: Self-hosting
+  - name: vuze-systemd
+    repo: ecliptik/vuze-systemd
+    about: "[Vuze](https://en.wikipedia.org/wiki/Vuze) service script for [systemd](https://systemd.io/)"
+    status: Archived
+    group: Self-hosting
+
+  - name: steve-dave
+    repo: ecliptik/steve-dave
+    about: "Random [Slack](https://slack.com/) status"
+    status: Archived
+    group: Bots and music
+  - name: walt-grover
+    repo: ecliptik/walt-grover
+    about: "Sets the [Slack](https://slack.com/) status to the [Spotify](https://www.spotify.com/) track playing"
+    status: Archived
+    group: Bots and music
+  - name: jack-burton
+    repo: ecliptik/jack-burton
+    about: "[Last.fm](https://www.last.fm/) scrobble grabber"
+    status: Archived
+    group: Bots and music
+  - name: minidisc-playlist
+    repo: ecliptik/minidisc-playlist
+    about: "A [Spotify](https://www.spotify.com/) playlist made with [Terraform](https://www.terraform.io/) that puts a track between every track"
+    status: Archived
+    group: Bots and music
+  - name: megabot
+    repo: ecliptik/megabot
+    about: "Uploads to [Mega](https://mega.io/) with [megatools](https://xff.cz/megatools/) and tells Slack"
+    status: Archived
+    group: Bots and music
+  - name: hubot-donkey
+    repo: ecliptik/hubot-donkey
+    about: "Donkey, a [Hubot](https://hubot.github.com/)"
+    status: Archived
+    group: Bots and music
+  - name: coffee-and-pie
+    repo: ecliptik/coffee-and-pie
+    about: "Random [HipChat](https://en.wikipedia.org/wiki/HipChat) messages during business hours"
+    status: Archived
+    group: Bots and music
+  - name: github2hipchat
+    repo: ecliptik/github2hipchat
+    about: "GitHub webhook that sends events to [HipChat](https://en.wikipedia.org/wiki/HipChat)"
+    status: Archived
+    group: Bots and music
+
+  - name: gill-hicks
+    repo: ecliptik/gill-hicks
+    about: "A [Flask](https://flask.palletsprojects.com/) app on [Kubernetes](https://kubernetes.io/) with [Terraform](https://www.terraform.io/)"
+    status: Archived
+    group: Cloud and ops
+  - name: docker-siege
+    repo: ecliptik/docker-siege
+    about: "Docker image for [Siege](https://github.com/JoeDog/siege) load testing"
+    status: Archived
+    group: Cloud and ops
+  - name: rancher-prometheus
+    repo: ecliptik/rancher-prometheus
+    about: "[Prometheus](https://prometheus.io/) stack for [Rancher](https://rancher.com/)"
+    status: Archived
+    group: Cloud and ops
+  - name: openafs-cookbook
+    repo: ecliptik/openafs-cookbook
+    about: "[Chef](https://www.chef.io/) cookbook for [OpenAFS](https://en.wikipedia.org/wiki/OpenAFS)"
+    status: Archived
+    group: Cloud and ops
+
+  - name: rpi
+    repo: ecliptik/rpi
+    about: "Various [Raspberry Pi](https://www.raspberrypi.com/) things"
+    status: Archived
+    group: Retro and gadgets
+  - name: devterm
+    repo: ecliptik/devterm
+    about: "Various [DevTerm](https://www.clockworkpi.com/devterm) things"
+    status: Archived
+    group: Retro and gadgets
+  - name: qmk_firmware-germ
+    repo: ecliptik/qmk_firmware-germ
+    about: "[QMK](https://qmk.fm/) firmware for gBoards keyboards"
+    status: Archived
+    group: Retro and gadgets
+  - name: steamos-custom
+    repo: ecliptik/steamos-custom
+    about: "A [SteamOS](https://store.steampowered.com/steamos) install with various tweaks"
+    status: Archived
+    group: Retro and gadgets
+  - name: technolust
+    repo: ecliptik/technolust
+    about: "An old [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle)) content management system from 2004"
+    status: Archived
+    group: Retro and gadgets
