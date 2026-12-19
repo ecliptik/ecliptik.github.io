@@ -583,7 +583,8 @@ table {
 
 .spotlight-item .spotlight-links {
     display: flex;
-    gap: 2ch;
+    flex-wrap: wrap;
+    gap: 0 2ch;
     margin-top: auto;
     margin-bottom: 0;
     white-space: nowrap;
@@ -619,6 +620,12 @@ table {
     .portfolio-table {
         min-width: 88ch;
     }
+}
+
+/* The tables' Source Code column shows bare names on desktop; the phone
+   layout shows the full ecliptik/<name> (see the 700px query). */
+.portfolio-table .repo-owner {
+    display: none;
 }
 
 /* Phones: no table look. Each row is a compact block: Name with the Status
@@ -677,6 +684,10 @@ table {
 
     .portfolio-table td:nth-child(3):empty {
         display: none;
+    }
+
+    .portfolio-table .repo-owner {
+        display: inline;
     }
 
     .portfolio-contrib td:nth-child(3) a {
