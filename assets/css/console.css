@@ -672,7 +672,7 @@ table {
 
     .portfolio-table td:nth-child(1) { grid-area: name; font-weight: bold; }
     .portfolio-table td:nth-child(2) { grid-area: about; }
-    .portfolio-table td:nth-child(3) { grid-area: source; font-size: 0.85em; }
+    .portfolio-table td:nth-child(3) { grid-area: source; font-size: 0.85em; font-style: italic; }
     .portfolio-table td:nth-child(4) { grid-area: status; text-align: right !important; }
 
     .portfolio-table td:nth-child(3):empty {
