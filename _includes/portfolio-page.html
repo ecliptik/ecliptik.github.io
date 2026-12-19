@@ -1,14 +1,14 @@
 {%- capture portfolio_body %}
-<h2 id="spotlight">Spotlight</h2>
+<h2 id="spotlight">{{ site.data.copy.portfolio.headings.spotlight }}</h2>
 {% include portfolio-spotlight.html %}
 
-<h2 id="ai">Built with AI agents</h2>
+<h2 id="ai">{{ site.data.copy.portfolio.headings.ai }}</h2>
 {% include portfolio-table.html projects=site.data.portfolio.ai %}
 
-<h2 id="artisanal">Hand-crafted and artisanal</h2>
+<h2 id="artisanal">{{ site.data.copy.portfolio.headings.artisanal }}</h2>
 {% include portfolio-table.html projects=site.data.portfolio.artisanal %}
 
-<h2 id="contributed">Contributed</h2>
+<h2 id="contributed">{{ site.data.copy.portfolio.headings.contributed }}</h2>
 {% include portfolio-contrib.html projects=site.data.portfolio.contributed %}
 {%- endcapture %}
 {%- capture portfolio_intro %}{% include portfolio-intro.md %}{% endcapture %}

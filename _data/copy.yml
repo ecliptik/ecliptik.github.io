@@ -1,0 +1,44 @@
+# Text the site's templates show: the header, the menu, the footer, labels on the portfolio page, and
+# a few small pages. Posts and pages have their own notes; the site's title and description are in
+# _config.yml.
+
+header:
+  user: micheal            # the prompt at the top: user@domain
+  domain: ecliptik.com
+
+menu:
+  blog: blog/
+  about: about/
+  portfolio: portfolio/
+  contact: contact/
+
+theme_toggle: Toggle theme # read by screen readers
+search_placeholder: Search
+
+footer:
+  email: email
+  social: social
+  rss: rss
+
+year_archive_heading: Blog posts from   # followed by the year
+
+redirect:
+  title: Redirecting&hellip;
+  link: Click here if you are not redirected.
+
+portfolio:
+  headings:
+    spotlight: Spotlight
+    ai: Built with AI agents
+    artisanal: Hand-crafted and artisanal
+    contributed: Contributed
+  columns:
+    name: Name
+    about: About
+    source: Source Code
+    status: Status
+    project: Project
+    contribution: Contribution
+    upstream: Upstream
+  website: website          # the link to a project's site
+  private_repo: private repo

@@ -10,10 +10,10 @@
   <colgroup><col class="col-name"><col class="col-about"><col class="col-source"><col class="col-status"></colgroup>
   <thead>
     <tr>
-      <th style="text-align: left"><strong>Name</strong></th>
-      <th style="text-align: left"><strong>About</strong></th>
-      <th style="text-align: left"><strong>Source Code</strong></th>
-      <th style="text-align: left"><strong>Status</strong></th>
+      <th style="text-align: left"><strong>{{ site.data.copy.portfolio.columns.name }}</strong></th>
+      <th style="text-align: left"><strong>{{ site.data.copy.portfolio.columns.about }}</strong></th>
+      <th style="text-align: left"><strong>{{ site.data.copy.portfolio.columns.source }}</strong></th>
+      <th style="text-align: left"><strong>{{ site.data.copy.portfolio.columns.status }}</strong></th>
     </tr>
   </thead>
   <tbody>
@@ -21,7 +21,7 @@
     {%- if p.repo_url %}{% assign repo_link = p.repo_url %}{% elsif p.repo %}{% capture repo_link %}https://github.com/{{ p.repo }}{% endcapture %}{% else %}{% assign repo_link = nil %}{% endif %}
     {%- if p.site %}{% assign link = p.site %}{% else %}{% assign link = repo_link %}{% endif %}
     {%- capture about_text %}{{ p.about | markdownify | strip_html | strip }}{% if p.note %} · {{ p.note }}{% endif %}{% endcapture %}
-    {%- if p.repo %}{% assign source = p.repo | remove_first: "ecliptik/" %}{% elsif p.private %}{% assign source = "private repo" %}{% else %}{% assign source = "" %}{% endif %}
+    {%- if p.repo %}{% assign source = p.repo | remove_first: "ecliptik/" %}{% elsif p.private %}{% assign source = site.data.copy.portfolio.private_repo %}{% else %}{% assign source = "" %}{% endif %}
     <tr>
       <td style="text-align: left" title="{{ p.name | escape }}">{% if link %}<a href="{{ link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</td>
       <td style="text-align: left" title="{{ about_text | strip | escape }}">{{ p.about | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.note %} <span class="portfolio-note">· {{ p.note }}</span>{% endif %}</td>

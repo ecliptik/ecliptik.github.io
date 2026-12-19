@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<h2>Blog posts from {{ page.year }}</h2>
+<h2>{{ site.data.copy.year_archive_heading }} {{ page.year }}</h2>
 
 <table>
 {% for post in site.posts %}

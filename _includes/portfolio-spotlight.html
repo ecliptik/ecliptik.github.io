@@ -4,7 +4,7 @@
 <a href="https://github.com/{{ p.repo }}"><img src="{{ p.image }}" alt="{{ p.alt }}"></a>
 <h3 class="no_toc">{{ p.name }}</h3>
 <p>{{ p.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
-<p class="spotlight-links"><a href="https://github.com/{{ p.repo }}" title="{{ p.repo }}">{{ p.repo }}</a>{% if p.site %}<a href="{{ p.site }}">website</a>{% endif %}</p>
+<p class="spotlight-links"><a href="https://github.com/{{ p.repo }}" title="{{ p.repo }}">{{ p.repo }}</a>{% if p.site %}<a href="{{ p.site }}">{{ site.data.copy.portfolio.website }}</a>{% endif %}</p>
 </div>
 {%- endfor %}
 </div>
