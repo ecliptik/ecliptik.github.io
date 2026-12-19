@@ -1,5 +1,5 @@
 # Text the site's templates show: the header, the menu, the footer, labels on the portfolio page, and
-# a few small pages. Posts and pages have their own notes; the site's title and description are in
+# a few small pages. Posts and pages are their own files; the site's title and description are in
 # _config.yml.
 
 header:
