@@ -3,7 +3,11 @@
 # _config.yml.
 
 header:
-  user: micheal            # the prompt at the top: use
+  user: micheal            # the prompt at the top: user@domain
+  domain: ecliptik.com
+
+menu:
+  blog: blog/
   about: about/
   portfolio: portfolio/
   contact: contact/
