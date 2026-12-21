@@ -379,25 +379,12 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Links inside text are underlined, so they don't rely on colour alone. Lists of links and tables are not:
-   everything in them is a link. */
-main.container p a:not(:has(img)),
-main.container li a:not(:has(img)),
-main.container dd a,
-main.container blockquote a,
-main.container > a:not(:has(img)),
-main.container span a:not(:has(img)) {
+/* Every link in the page's content is underlined, so none relies on colour alone. The header menu and the footer
+   are outside main and stay plain. */
+main.container a:not(:has(img)):not(:hover) {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
-}
-
-main.container .toc__list a,
-main.container .post-date a,
-main.container .spotlight-links a,
-main.container table td a,
-#results-container a {
-    text-decoration: none;
 }
 
 /* ============================================
