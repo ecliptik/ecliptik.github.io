@@ -17,7 +17,7 @@ A couple of weeks ago I took a spare RaspberryPi 3 leftover from my [old k3s clu
 
 I've had a [Pi-hole](https://pi-hole.net/) running on an older Raspberry Pi B with Debian for a few years, but wanted a few additional features, notably using [DNSCRYPT](https://www.dnscrypt.org/) to encrypt DNS traffic so our ISP wouldn't be able to use it for anything and/or using [DNS-over-HTTPS](https://en.wikipedia.org/wiki/DNS_over_HTTPS). I originally was going to setup Pi-hole on the new OpenBSD Pi, but quickly found out that Pi-hole doesn't work on OpenBSD.
 
-A quick search, turned up  an excellent [Pi-hole on OpenBSD](https://bghost.xyz/post/pihole_on_openbsd/) guide, which cleverly uses the [vmm hypervisor](https://www.openbsd.org/faq/faq16.html) to run a Linux VM and install Pi-hole there. This however was also a dead-end since the guide was assuming an x86 install and not arm64. Unfortunately it seems that the OpenBSD arm64 port doesn't have `vmm` so installing a VM wouldn't work, and probably wasn't a great idea for performance anyway.
+A quick search, turned up  an excellent [Pi-hole on OpenBSD](https://web.archive.org/web/20200813101853/https://bghost.xyz/post/pihole_on_openbsd/) guide, which cleverly uses the [vmm hypervisor](https://www.openbsd.org/faq/faq16.html) to run a Linux VM and install Pi-hole there. This however was also a dead-end since the guide was assuming an x86 install and not arm64. Unfortunately it seems that the OpenBSD arm64 port doesn't have `vmm` so installing a VM wouldn't work, and probably wasn't a great idea for performance anyway.
 
 The guide did include a reference to using [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy), which is available as a package for OpenBSD arm64. Reading through the features it can do almost everything Pi-hole can and more,
 
@@ -71,7 +71,7 @@ I am using the [Cloudflare 1.1.1.1](https://1.1.1.1/) DNS revolvers since they p
 server_names = ['cloudflare', 'cloudflare-ipv6']
 
 #Listen on local and LAN addresses for DNS
-listen_addresses = ['127.0.0.1:53', '[::1]:53', '192.168.7.221:53', '[fd82:738a:110d:1:2259:a6b:cd78:733b]:53']
+listen_addresses = ['127.0.0.1:53', '[::1]:53', '192.0.2.221:53', '[2001:db8::221]:53']
 max_clients = 250
 user_name = '_dnscrypt-proxy'
 
@@ -265,13 +265,13 @@ This certificate is then used to listen on IPv4 and IPv6 addresses for DoH on po
 ```
 #DNS over HTTPS configuration
 [local_doh]
-  listen_addresses = ['127.0.0.1:3000', '[::1]:3000', '192.168.7.221:3000', '[fd82:738a:110d:1:2259:a6b:cd78:733b]:3000']
+  listen_addresses = ['127.0.0.1:3000', '[::1]:3000', '192.0.2.221:3000', '[2001:db8::221]:3000']
   path = "/dns-query"
   cert_file = "/home/micheal/dnscrypt-proxy/localhost.pem"
   cert_key_file = "/home/micheal/dnscrypt-proxy/localhost.pem"
 ```
 
-Firefox is then configured to use dnscrypt-proxy, for example over IPv6, `https://fd82:738a:110d:1:2259:a6b:cd78:733b:3000/dns-query`.
+Firefox is then configured to use dnscrypt-proxy, for example over IPv6, `https://2001:db8::221:3000/dns-query`.
 
 ### Enabling dnscrypt-proxy
 
@@ -293,14 +293,14 @@ Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 127.0.0.1:53 [UDP]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 127.0.0.1:53 [TCP]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [::1]:53 [UDP]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [::1]:53 [TCP]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 192.168.7.221:53 [UDP]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 192.168.7.221:53 [TCP]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [fd82:738a:110d:1:2259:a6b:cd78:733b]:53 [UDP]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [fd82:738a:110d:1:2259:a6b:cd78:733b]:53 [TCP]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 192.0.2.221:53 [UDP]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to 192.0.2.221:53 [TCP]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [2001:db8::221]:53 [UDP]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to [2001:db8::221]:53 [TCP]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://127.0.0.1:3000/dns-query [DoH]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://[::1]:3000/dns-query [DoH]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://192.168.7.221:3000/dns-query [DoH]
-Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://[fd82:738a:110d:1:2259:a6b:cd78:733b]:3000/dns-query [DoH]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://192.0.2.221:3000/dns-query [DoH]
+Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Now listening to https://[2001:db8::221]:3000/dns-query [DoH]
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Source [public-resolvers] loaded
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Source [relays] loaded
 Mar 12 11:15:59 majora dnscrypt-proxy[1888]: Loading the set of whitelisting rules from [/home/micheal/dnscrypt-proxy/allowlist.txt]
@@ -365,7 +365,7 @@ Here is the full configuration of `/etc/dnscrypt-proxy` combined from all the sn
 server_names = ['cloudflare', 'cloudflare-ipv6']
 
 #Listen on local and LAN addresses for DNS
-listen_addresses = ['127.0.0.1:53', '[::1]:53', '192.168.7.221:53', '[fd82:738a:110d:1:2259:a6b:cd78:733b]:53']
+listen_addresses = ['127.0.0.1:53', '[::1]:53', '192.0.2.221:53', '[2001:db8::221]:53']
 max_clients = 250
 user_name = '_dnscrypt-proxy'
 
@@ -439,7 +439,7 @@ ignore_system_dns = false
 
 #DNS over HTTPS configuration
 [local_doh]
-  listen_addresses = ['127.0.0.1:3000', '[::1]:3000', '192.168.7.221:3000', '[fd82:738a:110d:1:2259:a6b:cd78:733b]:3000']
+  listen_addresses = ['127.0.0.1:3000', '[::1]:3000', '192.0.2.221:3000', '[2001:db8::221]:3000']
   path = "/dns-query"
   cert_file = "/home/micheal/dnscrypt-proxy/localhost.pem"
   cert_key_file = "/home/micheal/dnscrypt-proxy/localhost.pem"

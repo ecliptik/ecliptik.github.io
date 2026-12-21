@@ -17,7 +17,7 @@ One of the most interesting features of [Azure Container Instances](https://docs
 By using the ACI Connector for Kubernetes on a Raspberry PI, a cluster can run homogenous ARM containers on-prem, but still have the ability to deploy and manage x86 containers to a cloud provider.
 
 Read more about Azure Container Instances,
-- [https://thenewstack.io/azure-container-instances-mean-cheaper-agile-container-tools-way/](https://thenewstack.io/azure-container-instances-mean-cheaper-agile-container-tools-way/)
+- [https://thenewstack.io/azure-container-instances-mean-cheaper-agile-container-tools-way/](https://web.archive.org/web/20190818131724/https://thenewstack.io/azure-container-instances-mean-cheaper-agile-container-tools-way/)
 - [https://docs.microsoft.com/en-us/azure/container-instances/](https://docs.microsoft.com/en-us/azure/container-instances/)
 - [https://azure.microsoft.com/en-us/blog/announcing-azure-container-instances/](https://azure.microsoft.com/en-us/blog/announcing-azure-container-instances/)
 
@@ -122,7 +122,7 @@ docker push ecliptik/aci-connector-k8s:alpine-armhf
 ## Running the ACI Connector
 Now that we have a armhf image capable of running on a Raspberry Pi, we can deploy the pod to a [Raspberry Pi Kubernetes cluster](http://www.ecliptik.com/Raspberry-Pi-Kubernetes-Cluster/).
 
-First clone the [aci-connector-k8s](https://github.com/Azure/aci-connector-k8s) repository onto the Raspberry Pi cluster master,
+First clone the [aci-connector-k8s](https://web.archive.org/web/20170925152725/https://github.com/azure/aci-connector-k8s) repository onto the Raspberry Pi cluster master,
 
 ```console
 git clone https://github.com/Azure/aci-connector-k8s.git
@@ -144,7 +144,7 @@ Under `spec` in the `examples/aci-connector.yaml` add the RBAC role,
 serviceAccountName: aci-connector-sa
 ```
 
-Finally after the connector is setup to use the armhf image and RBAC, follow the rest of the _Quickstart_ guide in the aci-connector-k8s [README](https://github.com/Azure/aci-connector-k8s/blob/master/README.md) to set up everything else required to run the connector (Azure keys, deployment of service, etc).
+Finally after the connector is setup to use the armhf image and RBAC, follow the rest of the _Quickstart_ guide in the aci-connector-k8s [README](https://web.archive.org/web/20170925152725/https://github.com/azure/aci-connector-k8s) to set up everything else required to run the connector (Azure keys, deployment of service, etc).
 
 ## Working Example
 
@@ -220,7 +220,7 @@ Verify pod deployed and is running in ACI,
 ```console
 kubectl get pods -o wide
  NAME                             READY     STATUS    RESTARTS   AGE       IP               NODE
- aci-connector-1696751608-tcjcq   1/1       Running   0          24m       10.244.2.4       tael
+ aci-connector-1696751608-tcjcq   1/1       Running   0          24m       192.0.2.4        tael
  nginx                            1/1       Running   0          10s       104.42.235.280   aci-connector
 ```
 
@@ -235,4 +235,4 @@ While researching and setting this up I came across many good resources on runni
 ARM Docker Image Repositories
 - [arm32v6](https://hub.docker.com/u/arm32v6/) - Works on RPI 3 with [HypriotOS](https://blog.hypriot.com/downloads/) 32-bit
 - [arm32v7](https://hub.docker.com/u/arm32v7/) - Works on RPI 3 with [HypriotOS](https://blog.hypriot.com/downloads/) 32-bit
-- [arm64v8](https://hub.docker.com/u/arm64v8/) - Currently no 64-bit version of HypriotOS, but will work on [Packet.net Type 2A Instances](https://www.packet.net/bare-metal/servers/type-2a/)
+- [arm64v8](https://hub.docker.com/u/arm64v8/) - Currently no 64-bit version of HypriotOS, but will work on [Packet.net Type 2A Instances](https://web.archive.org/web/20170811003715/https://www.packet.net/bare-metal/servers/type-2a/)

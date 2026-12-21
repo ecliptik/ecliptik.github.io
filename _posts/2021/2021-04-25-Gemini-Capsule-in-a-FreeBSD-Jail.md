@@ -14,11 +14,11 @@ With the [recent release of FreeBSD 13](https://www.freebsd.org/releases/13.0R/a
 
 In particular, [FreeBSD Jails](https://docs.freebsd.org/en/books/handbook/jails/) have always interested me, although I've never used them in practice. Over the years I've managed [operating system virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) through Solaris Zones and Docker containers, and Jails seem like and good middle ground between the two - easier to manage than zones and closer to the OS than Docker.
 
-I also want to run my own [Gemini](https://gemini.circumlunar.space) capsule locally to use some of the features that my other hosted capsules don't have (like SCGI/CGI) and setting up a capsule in a Jail is a good way to learn both at the same time.
+I also want to run my own [Gemini](https://web.archive.org/web/20210418225758/https://gemini.circumlunar.space/) capsule locally to use some of the features that my other hosted capsules don't have (like SCGI/CGI) and setting up a capsule in a Jail is a good way to learn both at the same time.
 
 ## Installing FreeBSD on a RaspberryPi
 
-Installing FreeBSD on a RaspberryPi is relatively easy, [downloading the FreeBSD 13 RPI image](https://download.freebsd.org/ftp/releases/arm64/aarch64/ISO-IMAGES/13.0/) and booting from the SD card to get started. Everything will come up automatically, and you can ssh in with the default user:pass of `freebsd:freebsd`.
+Installing FreeBSD on a RaspberryPi is relatively easy, [downloading the FreeBSD 13 RPI image](https://web.archive.org/web/20210421053259/https://download.freebsd.org/ftp/releases/arm64/aarch64/ISO-IMAGES/13.0/) and booting from the SD card to get started. Everything will come up automatically, and you can ssh in with the default user:pass of `freebsd:freebsd`.
 
 A few post-install things I did to secure the host more,
 
@@ -66,7 +66,7 @@ host$ echo 'ezjail_enable="YES"' | doas tee -a /etc/rc.conf
 Create a new jail named `thesours`, using the new second loopback and a new LAN IP on the interface `em0`,
 
 ```shell
-host$ doas ezjail-admin create thesours 'lo1|127.0.1.1,em0|192.168.7.223'
+host$ doas ezjail-admin create thesours 'lo1|127.0.1.1,em0|192.0.2.223'
 ```
 
 This installs a FreeBSD 13 (default version is the host version) jail filesystem in `/usr/jails/thesours/` and will take a while to download and extract.
@@ -78,7 +78,7 @@ host$ doas ezjail-admin list
 STA JID  IP              Hostname                       Root Directory
 --- ---- --------------- ------------------------------ ------------------------
 DR  1    127.0.1.1       thesours                       /usr/jails/thesours
-    1    ue0|192.168.7.223
+    1    ue0|192.0.2.223
 ```
 
 ### Setting up the Jail
