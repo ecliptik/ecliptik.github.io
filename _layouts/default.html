@@ -19,15 +19,16 @@
 </head>
 
 <body class="terminal">
-  <div class="container">
+  <a class="skip-link" href="#main">{{ site.data.copy.skip_link }}</a>
+  <header class="container">
     <div class="terminal-nav">
       <div class="terminal-header-line">
-        <header class="terminal-logo">
+        <div class="terminal-logo">
           <div class="logo">
             <span class="prompt-user">{{ site.data.copy.header.user }}</span>@<a href="/">{{ site.data.copy.header.domain }}</a>
           </div>
-        </header>
-        <nav class="terminal-menu">
+        </div>
+        <nav class="terminal-menu" aria-label="{{ site.data.copy.menu.label }}">
          <ul>
            <li><a href="/">~</a></li>
            <li><a href="/blog/">{{ site.data.copy.menu.blog }}</a></li>
@@ -70,13 +71,18 @@
         </div>
       </div>
     </div>
-  </div>
-  <div class="container">
-    {{ content }}
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    {%- unless content contains '<h1' %}
+    <div class="visually-hidden"><h1>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }}{% endif %}</h1></div>
+    {%- endunless %}
+    {% include pictures.html html=content %}
+  </main>
+  <footer class="container">
     <div class="footer">
       &copy; {{ site.time | date: '%Y' }} {{ site.author.name }} [<a href="mailto:{{ site.links.email }}">{{ site.data.copy.footer.email }}</a>|<a rel="me" href="{{ site.links.sociallink }}">{{ site.data.copy.footer.social }}</a>|<a href="/feed.xml">{{ site.data.copy.footer.rss }}</a>]
     </div>
-  </div>
+  </footer>
 {%- include analytics.html -%}
 </body>
 </html>

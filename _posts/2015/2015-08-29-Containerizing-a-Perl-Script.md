@@ -227,7 +227,7 @@ Version: 1.0
 
 ## Conclusions
 
-By using the `-slim` variant of Debian for the base image and multi-stage builds, the resulting container size is just over 130MB. Using a smaller image like [Alpine Linux](https://hub.docker.com/_/alpine/) could further reduce the image size, but could introduce [known caveats](http://gliderlabs.viewdocs.io/docker-alpine/caveats/) because of [musl libc and glibc differences](https://wiki.musl-libc.org/functional-differences-from-glibc.html).
+By using the `-slim` variant of Debian for the base image and multi-stage builds, the resulting container size is just over 130MB. Using a smaller image like [Alpine Linux](https://hub.docker.com/_/alpine/) could further reduce the image size, but could introduce [known caveats](https://web.archive.org/web/20150908011003/http://gliderlabs.viewdocs.io/docker-alpine/caveats/) because of [musl libc and glibc differences](https://wiki.musl-libc.org/functional-differences-from-glibc.html).
 
 ```console
 🚀➜ docker images
@@ -236,8 +236,8 @@ ps-perl             latest              938c3dde86d7        29 minutes ago      
 
 ## Additional References
 
-- [Dockerising a Perl application](http://robn.io/docker-perl/)
-- [Downsizing Docker Containers](https://intercityup.com/blog/downsizing-docker-containers.html)
+- [Dockerising a Perl application](https://web.archive.org/web/20150822053341/http://robn.io/docker-perl/)
+- [Downsizing Docker Containers](https://web.archive.org/web/20150706130522/https://intercityup.com/blog/downsizing-docker-containers.html)
 - [Proc::ProcessTable Example](http://search.cpan.org/~durist/Proc-ProcessTable-0.39/ProcessTable.pm)
 
 (Updated 9/11/2020)

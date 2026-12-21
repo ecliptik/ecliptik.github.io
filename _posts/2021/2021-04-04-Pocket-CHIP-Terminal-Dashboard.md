@@ -12,7 +12,7 @@ redirect_from: /Pocket-CHIP-Terminal-Dashboard/
 
 When I first got my [Pocket C.H.I.P.](/blog/2021/Pocket-CHIP/) one of the first thoughts I had was to use it as sort of a mini-desktop terminal to display things like weather, new mail, etc. After doing some [other tinkering](/blog/2021/CHIP-Serial-Console/) with it first, it has been on my desk the last couple of weeks displaying the following information,
 
-* Latest local toot in [Fosstodon](https://fosstodon.org/web/timelines/public/local) using [Toot](https://github.com/ihabunek/toot)
+* Latest local toot in [Fosstodon](https://fosstodon.org/public/local) using [Toot](https://github.com/ihabunek/toot)
 * Top 10 [Hacker News](https://news.ycombinator.com) posts using [haxor-news](https://github.com/donnemartin/haxor-news)
 * Current weather from [wttr.in](https://wttr.in)
 * Current time with [tty-clock](https://github.com/xorg62/tty-clock)

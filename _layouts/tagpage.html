@@ -4,9 +4,15 @@ layout: default
 
 <h1>#{{ page.tag }}</h1>
 <table>
+  <caption class="visually-hidden">{{ site.data.copy.post_table.tagged }} #{{ page.tag }}</caption>
+  <thead class="visually-hidden">
+    <tr><th scope="col">{{ site.data.copy.post_table.date }}</th><th scope="col">{{ site.data.copy.post_table.title }}</th></tr>
+  </thead>
+  <tbody>
 {%- for post in site.tags[page.tag] -%}
   <tr>
     <td>{{ post.date | date: "%b %d %Y" }}</td><td><a href="{{ post.url }}">{{ post.title }}</a></td>
   </tr>
 {%- endfor -%}
+</tbody>
 </table>

@@ -46,5 +46,5 @@ Things I've built are on my [portfolio](/portfolio/).
 | [vim](https://www.vim.org/) | **Project Management** |
 | [fluxbox](http://fluxbox.org/) | [Confluence](https://www.atlassian.com/software/confluence) |
 | [WindowMaker](https://www.windowmaker.org/) | [Jira](https://www.atlassian.com/software/jira) |
-| | [Agile Development](http://www.agilemanifesto.org/) |
+| | [Agile Development](https://agilemanifesto.org/) |
 | | [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) |

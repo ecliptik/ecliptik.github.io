@@ -6,7 +6,10 @@ header:
   user: micheal            # the prompt at the top: user@domain
   domain: ecliptik.com
 
+skip_link: Skip to content # the first link on every page, shown when it has the keyboard focus
+
 menu:
+  label: Main menu         # read by screen readers
   blog: blog/
   about: about/
   portfolio: portfolio/
@@ -14,11 +17,18 @@ menu:
 
 theme_toggle: Toggle theme # read by screen readers
 search_placeholder: Search
+search_label: Search the blog posts # read by screen readers
 
 footer:
   email: email
   social: social
   rss: rss
+
+post_table:                # the hidden headings of the post lists, read by screen readers
+  date: Date
+  title: Title
+  all: All blog posts
+  tagged: Blog posts tagged
 
 year_archive_heading: Blog posts from   # followed by the year
 

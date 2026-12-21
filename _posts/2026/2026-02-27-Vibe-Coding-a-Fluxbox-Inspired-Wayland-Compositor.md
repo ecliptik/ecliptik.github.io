@@ -7,7 +7,7 @@ tags: linux ai claude desktop wayland
 redirect_from: /vibe-coding-a-fluxbox-inspired-wayland-compositor/
 ---
 
-Everything after this paragraph was written with AI. I had [Claude Code](https://www.anthropic.com/claude/code) generate this post from it's memories, git logs, shell history and interview after working on this project.
+Everything after this paragraph was written with AI. I had [Claude Code](https://claude.com/product/claude-code) generate this post from it's memories, git logs, shell history and interview after working on this project.
 
 ---
 Written by Claude:
@@ -30,7 +30,7 @@ In February 2026, I built Fluxbox again — for Wayland — in 6 active developm
 | 5 man pages | 5 packaging targets |
 | 6 active development days | 153 commits |
 
-The project is called [fluxland](https://github.com/ecliptik/fluxland), and it was 100% vibe coded using [Claude Code](https://docs.anthropic.com/en/docs/claude-code) with [Claude Code Teams](https://docs.anthropic.com/en/docs/claude-code/teams) orchestration. This is the story of how it was built and what I learned about agentic software development along the way.
+The project is called [fluxland](https://github.com/ecliptik/fluxland), and it was 100% vibe coded using [Claude Code](https://docs.anthropic.com/en/docs/claude-code) with [Claude Code Teams](https://code.claude.com/docs/en/agent-teams) orchestration. This is the story of how it was built and what I learned about agentic software development along the way.
 
 ## Why a Wayland compositor?
 
@@ -76,7 +76,7 @@ Then I left for a two week vacation. It turned out to be the right rhythm — th
 
 ## The moment it clicked: team orchestration
 
-Everything above could have been done with a single Claude Code session. What changed the game was [Claude Code Teams](https://docs.anthropic.com/en/docs/claude-code/teams).
+Everything above could have been done with a single Claude Code session. What changed the game was [Claude Code Teams](https://code.claude.com/docs/en/agent-teams).
 
 The breakthrough wasn't Claude writing code — it was running 4-5 agents simultaneously in tmux, filling the role of engineering manager rather than developer. I've been a tmux user for years (old sysadmin habits), so I already had a `.tmux.conf` that made navigation between panes natural. Watching AI agents take over those familiar panes and start working in parallel was the moment agentic development stopped being a novelty and started feeling like a real workflow.
 

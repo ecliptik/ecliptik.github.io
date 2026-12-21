@@ -10,7 +10,7 @@ redirect_from: /Launching-a-Gemini-Capsule/
 
 ## Gemawhat?
 
-Even since I started [using Mastodon](/blog/2021/One-Week-With-Mastodon/) a couple of weeks ago, [Project Gemini](https://gemini.circumlunar.space) is one of the most exciting new technologies I've discovered in my [local feed](https://fosstodon.org/web/timelines/public/local).
+Even since I started [using Mastodon](/blog/2021/One-Week-With-Mastodon/) a couple of weeks ago, [Project Gemini](https://web.archive.org/web/20210127141154/https://gemini.circumlunar.space/) is one of the most exciting new technologies I've discovered in my [local feed](https://fosstodon.org/public/local).
 
 I won't go into full detail on what Gemini is, but similar to [why I made a Gopherhole](/blog/2021/Making-a-Gopherhole-and-Phlog/), Gemini is a newer Internet protocol that strips away the bloat of the modern web to a core set of concepts, generality, and maximum power-to-weight-ratio.
 
@@ -39,7 +39,7 @@ Manually converting markdown posts, using `scp` to copy them to RTC, and putting
 * Basic header/footer support
 * Build a [gemfeed](https://tildegit.org/solderpunk/gemfeed) to syndicate in Geminispace
 
-Iterating on the [tools I wrote for Gopher](https://www.ecliptik.com/Making-a-Gopherhole-and-Phlog/) by including using `md2gemini` to convert to `Gemtext` got me partially there, but was still missing some more features. After more iterations, I had [updatesmallweb.sh](https://github.com/ecliptik/ecliptik.github.io/blob/master/_scripts/updatesmallweb.sh) that converts Jekyll posts to Gopher and Gemini. Now whenever I publish a post on Jekyll, I can run this script to convert the post to Gopher and Gemini. Doing `git push` to github, then `git pull` on RTC and everything is up-to-date.
+Iterating on the [tools I wrote for Gopher](https://www.ecliptik.com/Making-a-Gopherhole-and-Phlog/) by including using `md2gemini` to convert to `Gemtext` got me partially there, but was still missing some more features. After more iterations, I had [updatesmallweb.sh](https://github.com/ecliptik/ecliptik.github.io/blob/1f75388c48ffcbfb950c82e63800ae24763ca10b/_scripts/updatesmallweb.sh) that converts Jekyll posts to Gopher and Gemini. Now whenever I publish a post on Jekyll, I can run this script to convert the post to Gopher and Gemini. Doing `git push` to github, then `git pull` on RTC and everything is up-to-date.
 
 Here's the script in action building the gopherhole and capsule,
 

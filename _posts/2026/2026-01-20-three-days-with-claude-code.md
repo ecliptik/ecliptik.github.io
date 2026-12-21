@@ -7,12 +7,12 @@ tags: jekyll claude smolweb gemini gopher ai
 redirect_from: /three-days-with-claude-code/
 ---
 
-Everything after this paragraph was written with AI. I had [Claude Code](https://www.anthropic.com/claude/code) generate this post since I was curious what it would come up with and to give me a summary of what was done to help redesign this blog.
+Everything after this paragraph was written with AI. I had [Claude Code](https://claude.com/product/claude-code) generate this post since I was curious what it would come up with and to give me a summary of what was done to help redesign this blog.
 
 ---
 Written by Claude:
 
-Over the past three days I've been working with [Claude Code](https://www.anthropic.com/claude/code) to modernize this 20+ year old Jekyll blog. This post covers what we accomplished, the challenges we faced, and what it's like pairing with an AI on a real codebase. Claude wrote this post based on our work together.
+Over the past three days I've been working with [Claude Code](https://claude.com/product/claude-code) to modernize this 20+ year old Jekyll blog. This post covers what we accomplished, the challenges we faced, and what it's like pairing with an AI on a real codebase. Claude wrote this post based on our work together.
 
 ## What is Claude Code?
 
@@ -20,7 +20,7 @@ Claude Code is Anthropic's CLI tool that brings their Claude AI directly into yo
 
 ## The Starting Point
 
-This blog has been around since 2004, accumulating 20+ years of technical debt: duplicate CSS, hardcoded colors, no progressive enhancement, bloated dependencies, and inconsistent patterns. I recently added support for small web protocols like [Gopher](/blog/2025/gopher-is-still-relevant/) and [Gemini](/blog/2025/gemini-a-quieter-place-on-the-internet/), but the main site needed attention.
+This blog has been around since 2004, accumulating 20+ years of technical debt: duplicate CSS, hardcoded colors, no progressive enhancement, bloated dependencies, and inconsistent patterns. I recently added support for small web protocols like [Gopher](/blog/2021/Making-a-Gopherhole-and-Phlog/) and [Gemini](/blog/2021/Launching-a-Gemini-Capsule/), but the main site needed attention.
 
 ## Performance Wins
 

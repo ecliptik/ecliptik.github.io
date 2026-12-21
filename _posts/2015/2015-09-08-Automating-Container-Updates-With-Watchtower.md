@@ -14,7 +14,7 @@ You have your services containerized, you've just deployed them to your fleet of
 
 There are a variety of tools to use in this situation, [Ansible](https://ansible.com), [Chef](https://www.chef.io/chef/), ssh and cronjobs, [Jenkins](https://jenkins-ci.org/), [Docker](https://www.docker.com/) itself, but stringing them all together and finding the right combination is tedious, time-consuming, and fragile. What you need it something to watch your running containers, check the Docker Registry for an updated container image, and then re-deploy the container with the exact same Docker run parameters.
 
-That's where [Watchtower](https://labs.ctl.io/watchtower-automatic-updates-for-docker-containers/) comes in.
+That's where [Watchtower](https://web.archive.org/web/20150819012501/https://labs.ctl.io/watchtower-automatic-updates-for-docker-containers/) comes in.
 
 ![Watchtower](/assets/images/posts/automating-container-updates-with-watchtower/watchtower.jpg)
 
@@ -50,7 +50,7 @@ time="2015-09-08T23:10:08Z" level=info msg="Checking containers for updated imag
 time="2015-09-08T23:15:11Z" level=info msg="Checking containers for updated images"
 ```
 
-If the nginx container image is updated and pushed to the registyr, Watchtower will notice the update, [stop the container gracefully](https://labs.ctl.io/gracefully-stopping-docker-containers/), and restart the container using the updated image,
+If the nginx container image is updated and pushed to the registyr, Watchtower will notice the update, [stop the container gracefully](https://web.archive.org/web/20150706121333/http://www.centurylinklabs.com/gracefully-stopping-docker-containers/), and restart the container using the updated image,
 
 ```console
 time="2015-09-08T23:36:11Z" level=info msg="Found new nginx;latest image (84b9c9eec0387b6fd3f41325acddde84f2fd2c1efea9b7c398826b71eeba8822)"

@@ -30,7 +30,7 @@ At first I did this without output redirection, and it flooded my terminal with 
 Aisle.z5: Infocom (Z-machine 5, Release 1 / Serial 990528)
 ```
 
-A quick search on Infocom and [Z-Machine](https://en.wikipedia.org/wiki/Z-machine), shows that Z-Machine was developed for interactive fiction in 1979 for Infocom text adventure games, of which Zork was the first and where the Z comes from. There's a whole lot of interesting [history](http://inform7.com/if/interpreters/) online about Z-Machine if anyone wants to know more (spoiler: it's related to [UCSD Pascal](https://en.wikipedia.org/wiki/UCSD_Pascal) P-Machine).
+A quick search on Infocom and [Z-Machine](https://en.wikipedia.org/wiki/Z-machine), shows that Z-Machine was developed for interactive fiction in 1979 for Infocom text adventure games, of which Zork was the first and where the Z comes from. There's a whole lot of interesting [history](https://web.archive.org/web/20150812144316/http://inform7.com/if/interpreters/) online about Z-Machine if anyone wants to know more (spoiler: it's related to [UCSD Pascal](https://en.wikipedia.org/wiki/UCSD_Pascal) P-Machine).
 
 ## Decoding Z-Machine
 
@@ -52,6 +52,6 @@ There are many other tools included in ztools that can provide additional inform
 
 ## Final Thoughts
 
-Interactive fiction is just more than a big blob of text. Since the early days of Z-Machine, these stories have not only included fascinating stories, but also puzzles and other methods of fully immersing a reader. Fully exploring and creating Z-Machine and Interactive fiction is best left to to the [experts](http://inform7.com/learn/) if you'd like to learn more.
+Interactive fiction is just more than a big blob of text. Since the early days of Z-Machine, these stories have not only included fascinating stories, but also puzzles and other methods of fully immersing a reader. Fully exploring and creating Z-Machine and Interactive fiction is best left to to the [experts](https://web.archive.org/web/20150912143022/http://inform7.com/learn/) if you'd like to learn more.
 
 It also appears the Z-code Tools are not packaged in [Debian](http://www.debian.org), and this may be a fun project to do sometime.

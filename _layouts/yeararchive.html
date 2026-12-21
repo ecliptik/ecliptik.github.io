@@ -5,6 +5,11 @@ layout: default
 <h2>{{ site.data.copy.year_archive_heading }} {{ page.year }}</h2>
 
 <table>
+  <caption class="visually-hidden">{{ site.data.copy.year_archive_heading }} {{ page.year }}</caption>
+  <thead class="visually-hidden">
+    <tr><th scope="col">{{ site.data.copy.post_table.date }}</th><th scope="col">{{ site.data.copy.post_table.title }}</th></tr>
+  </thead>
+  <tbody>
 {% for post in site.posts %}
   {% assign post_year = post.date | date: "%Y" %}
   {% if post_year == page.year %}
@@ -13,4 +18,5 @@ layout: default
   </tr>
   {% endif %}
 {% endfor %}
+  </tbody>
 </table>

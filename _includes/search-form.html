@@ -1,7 +1,7 @@
 <!-- HTML search field -->
 <div id="search-container">
-<input type="text" id="search-input" placeholder="{{ site.data.copy.search_placeholder }}">
-<ul id="results-container"></ul>
+<input type="search" id="search-input" aria-label="{{ site.data.copy.search_label }}" aria-controls="results-container" placeholder="{{ site.data.copy.search_placeholder }}">
+<ul id="results-container" aria-live="polite"></ul>
 </div>
 
 <!-- Lazy load search on first focus -->

@@ -17,7 +17,7 @@ In the ever expanding ways to hack [my Pocket C.H.I.P.](/blog/2021/Pocket-CHIP/)
 
 ## Required Software
 
-The C.H.I.P. is fully upgraded to Debian Buster, and there were some oddities with getting `dpkg` sorted out, so the package installs may not work exactly as defined here but are a general guide. It's also [booting into the console framebuffer](http://www.chip-community.org/index.php/Setting_up_text_mode_on_PocketCHIP_4.3) and not `X`, so there's no desktop environment or window manager running.
+The C.H.I.P. is fully upgraded to Debian Buster, and there were some oddities with getting `dpkg` sorted out, so the package installs may not work exactly as defined here but are a general guide. It's also [booting into the console framebuffer](https://web.archive.org/web/20201112040029/http://www.chip-community.org/index.php/Setting_up_text_mode_on_PocketCHIP_4.3) and not `X`, so there's no desktop environment or window manager running.
 
 The following tools are used,
 

@@ -12,7 +12,7 @@ redirect_from: /CHIP-Serial-Console/
 
 Since [getting a Pocket C.H.I.P](/blog/2021/Pocket-CHIP/), I'm looking for more ways to use it outside the original configuration, and came across a Hackernoon post on using a [CHIP as a serial console](https://medium.com/hackernoon/turn-your-pocketchip-into-a-badass-on-the-go-hardware-hackers-terminal-84b1edc939f).
 
-I also wanted to [install OpenBSD onto a RaspberryPi 3](https://brainsnapped.com/2020/10/22/openbsd-on-the-raspberry-pi-3-model-b/) - unlike most RaspberryPi installs where a sdcard image is flashed and boots up - OpenBSD requires following the [full installation procedure](https://www.openbsd.org/faq/faq4.html) on the console. Sure you could hook up it up to HDMI and a USB keyboard, but what's the fun in that? So I took the oppurtunity to do both.
+I also wanted to [install OpenBSD onto a RaspberryPi 3](https://web.archive.org/web/20210305000123/https://brainsnapped.com/2020/10/22/openbsd-on-the-raspberry-pi-3-model-b/) - unlike most RaspberryPi installs where a sdcard image is flashed and boots up - OpenBSD requires following the [full installation procedure](https://www.openbsd.org/faq/faq4.html) on the console. Sure you could hook up it up to HDMI and a USB keyboard, but what's the fun in that? So I took the oppurtunity to do both.
 
 ## Hardware
 
@@ -40,4 +40,4 @@ The serial console works well, although occasionally there is missing data, but 
 
 ## Conclusion
 
-While as much fun as this is, it's not nearly as useful as it could have been years ago when troubleshooting misbehaving [Sun Netra](https://shrubbery.net/~heas/sun-feh-2_1/Systems/Netra_t1_105/spec.html) or [Sun Fire](https://shrubbery.net/~heas/sun-feh-2_1/Systems/SunFire280R/SunFire280R.html) systems. For now though it's a good hack, useful in the right circumstances, and just looks cool.
+While as much fun as this is, it's not nearly as useful as it could have been years ago when troubleshooting misbehaving [Sun Netra](https://web.archive.org/web/20210924153335/https://shrubbery.net/~heas/sun-feh-2_1/Systems/Netra_t1_105/spec.html) or [Sun Fire](https://web.archive.org/web/20210924140920/https://shrubbery.net/~heas/sun-feh-2_1/Systems/SunFire280R/SunFire280R.html) systems. For now though it's a good hack, useful in the right circumstances, and just looks cool.

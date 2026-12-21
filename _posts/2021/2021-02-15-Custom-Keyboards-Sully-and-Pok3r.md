@@ -66,7 +66,7 @@ The MT3 profile is also extremely high, and the deep dish and feel of PBT makes 
 
 ### Holy Pandas
 
-Next on the list was replacing the switches with something less clicky and more tactile. The original "Sully" board had MX Greens which were extremely clicky and I wanted something different with MX blues in the pok3r, but wanted a change of pace from the last few years. While reading through keyboard sites, the phrase "Holy Panda" kept coming up and how they were fantastic tactile switches. Eventually I came across one of the original post that described the [origins of the Holy Panda](https://topclack.com/textclack/2018/12/19/holy-panda-switches-new-and-old-by-quakemz) and found that it was an entirely custom switch, made from two different switches.
+Next on the list was replacing the switches with something less clicky and more tactile. The original "Sully" board had MX Greens which were extremely clicky and I wanted something different with MX blues in the pok3r, but wanted a change of pace from the last few years. While reading through keyboard sites, the phrase "Holy Panda" kept coming up and how they were fantastic tactile switches. Eventually I came across one of the original post that described the [origins of the Holy Panda](https://web.archive.org/web/20210221220147/https://topclack.com/textclack/2018/12/19/holy-panda-switches-new-and-old-by-quakemz) and found that it was an entirely custom switch, made from two different switches.
 
 >The Holy Panda switch is the combination of the stem of a Halo True and the housing of a Invyr Panda. The result is the Holy Panda hybrid, one of the snappiest tactile mechanical switches available.
 
@@ -89,7 +89,7 @@ Did you know you can put foam in a keyboard to help dampen the sound? I had no i
 ![PCB Foam Sandwich](/assets/images/keyboards/IMG_4706.png)
 <figure><figcaption>PCB Foam Sandwich</figcaption></figure>
 
-I opted for foam from [MKUltra](https://mkultra.click/secret-file-cabinet/60-foam/), which I originally thought would go in the bottom of the case. When it arrived I discovered it was plate foam, which goes between the top plate and the PCB, making a sandwich. Even though it wasn't my original choice, it worked much better since now the entire board is a solid piece with exceptional dampening sounds. Combined with the Holy Panda tactile and `/dev/tty` thickness, it makes a satisfying THUNK with every keypress.
+I opted for foam from [MKUltra](https://web.archive.org/web/20210227060437/https://mkultra.click/secret-file-cabinet/60-foam/), which I originally thought would go in the bottom of the case. When it arrived I discovered it was plate foam, which goes between the top plate and the PCB, making a sandwich. Even though it wasn't my original choice, it worked much better since now the entire board is a solid piece with exceptional dampening sounds. Combined with the Holy Panda tactile and `/dev/tty` thickness, it makes a satisfying THUNK with every keypress.
 
 ### QMK Programming
 

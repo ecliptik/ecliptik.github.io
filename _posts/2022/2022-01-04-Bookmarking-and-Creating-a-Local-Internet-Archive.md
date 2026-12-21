@@ -112,4 +112,4 @@ I now have a featureful bookmarking service that I can use almost anywhere, and 
 - [Raindrop.io](https://raindrop.io)
 - [ArchiveBox](https://archivebox.io)
 - [Web Archiving Community](https://github.com/ArchiveBox/ArchiveBox/wiki/Web-Archiving-Community)
-- [On the Importance of Web Archiving](https://parameters.ssrc.org/2018/09/on-the-importance-of-web-archiving/)
+- [On the Importance of Web Archiving](https://web.archive.org/web/20190530170930/https://parameters.ssrc.org/2018/09/on-the-importance-of-web-archiving/)

@@ -9,7 +9,7 @@ redirect_from: /Making-a-Gopherhole-and-Phlog/
 
 ## But Why?
 
-The obvious questions is why make a Gopherhole (what [gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) sites are called) when all the action is on the [World Wide Web](https://en.wikipedia.org/wiki/World_Wide_Web) over `html` and `http`? Didn't those protocols win the Internet two decades ago? I didn't really think much about Gopher until I started reading more about the newer [Gemini](https://gemini.circumlunar.space) protocol on my foray [into Mastodon](/blog/2021/One-Week-With-Mastodon/) last week and figuratively went "down" the Gopherhole.
+The obvious questions is why make a Gopherhole (what [gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) sites are called) when all the action is on the [World Wide Web](https://en.wikipedia.org/wiki/World_Wide_Web) over `html` and `http`? Didn't those protocols win the Internet two decades ago? I didn't really think much about Gopher until I started reading more about the newer [Gemini](https://web.archive.org/web/20210127141154/https://gemini.circumlunar.space/) protocol on my foray [into Mastodon](/blog/2021/One-Week-With-Mastodon/) last week and figuratively went "down" the Gopherhole.
 
 ![Slides from 1992 Gopher presentation](/assets/images/posts/making-a-gopherhole-and-phlog/gopher-slides.png)
 <figure><figcaption>Slides from 1992 Gopher presentation</figcaption></figure>
@@ -30,11 +30,11 @@ I pondered joining for a few days to make sure I would stick with the commitment
 
 Finally I started adding things in `~ecliptik/public_gopher` and got to work on making a gohperhole. Creating a gopherhole has been well covered by others in other blog posts, which I heavily referenced when making the site,
 
-- [Making a Gopherhole](https://johngodlee.github.io/2019/11/20/gopher.html)
+- [Making a Gopherhole](https://web.archive.org/web/20210211084509/https://johngodlee.github.io/2019/11/20/gopher.html)
 - [Generating a Gopher site with Hugo](https://jfm.carcosa.net/blog/computing/hugo-gopher/)
 - [Gopher? Gopher.](https://petermolnar.net/article/gopher/)
 
-On RTC, home directories are world readable, so I poked around in some more well-known users `public_gopher` dirs and saw how their gopherholes were setup. I used the gopher browser [Bombadillo](https://bombadillo.colorfield.space) as my main tool to view Gopherspace, and coincidentally [Lagrange](https://gmi.skyjake.fi/lagrange/), the browser I was using to browse Gemini, also supported gopher and would use it occasionally as a GUI view.
+On RTC, home directories are world readable, so I poked around in some more well-known users `public_gopher` dirs and saw how their gopherholes were setup. I used the gopher browser [Bombadillo](https://web.archive.org/web/20210201194134/https://bombadillo.colorfield.space/) as my main tool to view Gopherspace, and coincidentally [Lagrange](https://gmi.skyjake.fi/lagrange/), the browser I was using to browse Gemini, also supported gopher and would use it occasionally as a GUI view.
 
 The resulting gopherhole was relatively simple,
 
@@ -205,13 +205,13 @@ These plaintext posts rendered much nicer and I was happy with how they turned o
 ![Phlog post in Bombadillo](/assets/images/posts/making-a-gopherhole-and-phlog/gopher-phlog-post-01.png)
 <figure><figcaption>Phlog post in Bombadillo</figcaption></figure>
 
-One final step was automatically generating a Phlog index of posts. The post [Making a Gopherhole](https://johngodlee.github.io/2019/11/20/gopher.html) that I used when making my own Gopherhole had a script on taking the last 10 posts and generating a gophermap of them. I took this script and modified it some to include some things like a basic layout template.
+One final step was automatically generating a Phlog index of posts. The post [Making a Gopherhole](https://web.archive.org/web/20210211084509/https://johngodlee.github.io/2019/11/20/gopher.html) that I used when making my own Gopherhole had a script on taking the last 10 posts and generating a gophermap of them. I took this script and modified it some to include some things like a basic layout template.
 
 ```bash
 #!/bin/bash
 
 #Create gophermap of last 10 posts
-#Originally from: https://johngodlee.github.io/2019/11/20/gopher.html
+#Originally from: https://web.archive.org/web/20210211084509/https://johngodlee.github.io/2019/11/20/gopher.html
 
 #Use layout file for header on gophermap
 cat _layouts/phlog > gophermap
@@ -270,7 +270,7 @@ HTM  [11]  ecliptik.com
 
 While writing these tools I initially was creating them on my laptop, putting them into a tarball, scping them to RTC and then untarring them. This added a lot of manual steps into the process, so I took the more modern workflow of checking the converted posts into git, cloning them to RTC, the symlinking them from the gopherhole. This way after writing a post (such as this one), I'll run the scripts, push and then pull on RTC and my phlog will be updated along with the WWW site.
 
-These tools and usage are describe more in their [README.md](https://github.com/ecliptik/ecliptik.github.io/blob/master/_gopher/README.md)
+These tools and usage are describe more in their [README.md](https://github.com/ecliptik/ecliptik.github.io/blob/39e6b4c3e01192b3ca8c985837630192baa57b12/_gopher/README.md)
 
 ## Conclusions
 

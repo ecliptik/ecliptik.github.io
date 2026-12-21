@@ -1,0 +1,20 @@
+{%- comment -%}
+  A page's HTML with a smaller WebP copy offered for every picture that has one beside it (photo.jpg and
+  photo.webp; `manage.py images` makes them). Browsers without WebP, and links to the picture, get the original.
+  All pictures but the first load when they are scrolled to.
+{%- endcomment -%}
+{%- assign webps = site.static_files | where: "extname", ".webp" | map: "path" | join: "|" | append: "|" -%}
+{%- assign parts = include.html | split: "<img " -%}
+{{- parts[0] -}}
+{%- for part in parts offset: 1 -%}
+  {%- assign attrs = part | split: ">" | first -%}
+  {%- assign src = attrs | split: 'src="' | slice: 1, 1 | first | split: '"' | first -%}
+  {%- assign webp = src | replace: ".jpeg", ".webp" | replace: ".jpg", ".webp" | replace: ".png", ".webp" -%}
+  {%- capture key %}{{ webp }}|{% endcapture -%}
+  {%- assign wrap = false -%}
+  {%- if webp != src and webps contains key %}{% assign wrap = true %}{% endif -%}
+  {%- if wrap %}<picture><source srcset="{{ webp }}" type="image/webp">{% endif -%}
+  <img {% unless forloop.first or attrs contains "loading=" %}loading="lazy" {% endunless %}{{ attrs }}>
+  {%- if wrap %}</picture>{% endif -%}
+  {{- part | remove_first: attrs | remove_first: ">" -}}
+{%- endfor -%}

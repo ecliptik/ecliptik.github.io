@@ -9,7 +9,7 @@ redirect_from: /Switching-to-Ghostty/
 
 ## Ghostty 👻
 
-In December 2024 the new terminal emulator [ghostty](https://ghostty.org/) created by mitchellh[](https://mitchellh.com/) (founder of [Hashicorp](https://www.hashicorp.com/)) was released.
+In December 2024 the new terminal emulator [ghostty](https://ghostty.org/) created by [mitchellh](https://mitchellh.com/) (founder of [Hashicorp](https://www.hashicorp.com/)) was released.
 
 I originally had the (incorrect) assumption that it was similar to other "new" terminal emulators that require a network connection, were built in javascript or had some sort of "AI" features wedged in.
 
