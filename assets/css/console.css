@@ -57,6 +57,7 @@
     --display-h1-decoration: 1;
 
     /* TokyoNight-Storm (Dark) theme - default */
+    color-scheme: dark;
     --bg: #24283b;
     --accent-bg: #1f2335;
     --th-bg: #3b4261;
@@ -89,6 +90,7 @@
 
 /* TokyoNight-Day (Light) theme - requires JavaScript */
 [data-theme="light"] {
+    color-scheme: light;
     --bg: #e1e2e7;
     --accent-bg: #d0d5e3;
     --th-bg: #c4c8da;
@@ -98,25 +100,25 @@
     --status-archived: #4f5884;
     --status-merged: #b4005a;
     --status-open: #8f3f00;
-    --text: #2d4f9e;
-    --text-light: #48598d;
+    --text: #3760bf;
+    --text-light: #495b8f;
     --border: #848cb5;
-    --accent: #1358b6;
-    --accent-light: #7419ec;
-    --code: #b6093b;
-    --preformatted: #006284;
-    --marked: #7419ec;
+    --accent: #1359b9;
+    --accent-light: #761cec;
+    --code: #b9093c;
+    --preformatted: #006486;
+    --marked: #761cec;
     --code-bg-color: #d0d5e3;
 
     /* Pygments syntax highlighting */
-    --pygments-one: #505985;    /* Comments */
-    --pygments-two: #2d4f9e;    /* Operators */
-    --pygments-three: #4a6230;  /* Keywords (green) */
-    --pygments-four: #9c3e00;   /* Constants (orange) */
-    --pygments-five: #1358b6;   /* Functions (blue) */
-    --pygments-six: #006284;    /* Strings (cyan) */
-    --pygments-seven: #b6093b;  /* Errors (red) */
-    --pygments-eight: #705732;  /* Built-ins (yellow) */
+    --pygments-one: #525a88;    /* Comments */
+    --pygments-two: #3760bf;    /* Operators */
+    --pygments-three: #4b6431;  /* Keywords (green) */
+    --pygments-four: #9e3f00;   /* Constants (orange) */
+    --pygments-five: #1359b9;   /* Functions (blue) */
+    --pygments-six: #006486;    /* Strings (cyan) */
+    --pygments-seven: #b9093c;  /* Errors (red) */
+    --pygments-eight: #735833;  /* Built-ins (yellow) */
 }
 
 @media only screen and (max-width: 850px) {
@@ -137,6 +139,7 @@
 /* Respect system preference when JavaScript is disabled */
 @media (prefers-color-scheme: light) {
     :root:not([data-theme]) {
+        color-scheme: light;
         --bg: #e1e2e7;
         --accent-bg: #d0d5e3;
         --th-bg: #c4c8da;
@@ -146,25 +149,25 @@
         --status-archived: #4f5884;
         --status-merged: #b4005a;
         --status-open: #8f3f00;
-        --text: #2d4f9e;
-        --text-light: #48598d;
+        --text: #3760bf;
+        --text-light: #495b8f;
         --border: #848cb5;
-        --accent: #1358b6;
-        --accent-light: #7419ec;
-        --code: #b6093b;
-        --preformatted: #006284;
-        --marked: #7419ec;
+        --accent: #1359b9;
+        --accent-light: #761cec;
+        --code: #b9093c;
+        --preformatted: #006486;
+        --marked: #761cec;
         --code-bg-color: #d0d5e3;
 
         /* Pygments syntax highlighting */
-        --pygments-one: #505985;    /* Comments */
-        --pygments-two: #2d4f9e;    /* Operators */
-        --pygments-three: #4a6230;  /* Keywords (green) */
-        --pygments-four: #9c3e00;   /* Constants (orange) */
-        --pygments-five: #1358b6;   /* Functions (blue) */
-        --pygments-six: #006284;    /* Strings (cyan) */
-        --pygments-seven: #b6093b;  /* Errors (red) */
-        --pygments-eight: #705732;  /* Built-ins (yellow) */
+        --pygments-one: #525a88;    /* Comments */
+        --pygments-two: #3760bf;    /* Operators */
+        --pygments-three: #4b6431;  /* Keywords (green) */
+        --pygments-four: #9e3f00;   /* Constants (orange) */
+        --pygments-five: #1359b9;   /* Functions (blue) */
+        --pygments-six: #006486;    /* Strings (cyan) */
+        --pygments-seven: #b9093c;  /* Errors (red) */
+        --pygments-eight: #735833;  /* Built-ins (yellow) */
     }
 }
 
@@ -179,6 +182,7 @@
 
 html {
     overflow-y: scroll;
+    background: var(--bg);
 }
 
 ::-moz-selection {
@@ -202,14 +206,7 @@ body {
     word-wrap: break-word;
 }
 
-/* Smooth theme transitions */
-body, a, .btn-ghost, .terminal-nav, .terminal-menu, .footer {
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
-}
-
-.preload * {
-    transition: none !important;
-}
+/* The theme's colours never fade: in Safari a fade could stop halfway, light text left on the dark background. */
 
 /* ============================================
    TYPOGRAPHY
@@ -755,19 +752,42 @@ img {
     display: block;
 }
 
-/* A link around an image is only as wide as the image. The images are display:block, so inside an inline <a> the link's
-   box otherwise stretches across the whole line: the empty space left and right of the picture was clickable and lit up
-   on hover. */
 picture {
     display: contents; /* the img inside is laid out as if the picture element were not there */
 }
 
+/* Only the picture of a link around an image can be clicked. An image given a width in percent (width="60%") needs the
+   link to be as wide as the column, so the empty space beside the picture takes no mouse. */
 a:has(> img, > picture) {
     display: block;
     width: fit-content;
     max-width: 100%;
     margin-left: auto;
     margin-right: auto;
+    pointer-events: none;
+}
+
+a:has(> img, > picture) img {
+    pointer-events: auto;
+}
+
+/* No highlight on mouse-over. The outline is for the keyboard's focus only. */
+main.container a:has(img):hover {
+    background-color: transparent;
+}
+
+a:has(> img, > picture):focus-visible {
+    outline: none;
+}
+
+a:has(> img, > picture):focus-visible img {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* The picture opens larger */
+a:is([href$=".jpg" i], [href$=".jpeg" i], [href$=".png" i], [href$=".gif" i], [href$=".webp" i]) img {
+    cursor: zoom-in;
 }
 
 /* Custom tooltips for images */

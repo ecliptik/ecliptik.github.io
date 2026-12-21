@@ -15,12 +15,22 @@
   }
 
   /**
+   * Get the theme the user chose, or null (none chosen, or the browser blocks storage)
+   */
+  function getStoredPreference() {
+    try {
+      return localStorage.getItem(STORAGE_KEY);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  /**
    * Get the user's theme preference from localStorage or system preference
    * @returns {string} 'dark' or 'light'
    */
   function getThemePreference() {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    return stored || getSystemPreference();
+    return getStoredPreference() || getSystemPreference();
   }
 
   /**
@@ -55,7 +65,9 @@
   function toggleTheme() {
     const current = document.documentElement.getAttribute('data-theme');
     const next = current === THEME_DARK ? THEME_LIGHT : THEME_DARK;
-    localStorage.setItem(STORAGE_KEY, next);
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch (e) { /* storage blocked: the choice lasts for this page */ }
     applyTheme(next);
   }
 
@@ -87,14 +99,14 @@
       toggleBtn.addEventListener('mouseleave', Tooltip.hide);
     }
 
-    // Listen for system theme changes (only applies if user hasn't set manual preference)
+    // Follow the system's theme (when none was chosen), a choice made in another tab, and one made since this page
+    // was left, when the browser brings it back as it was
     window.matchMedia('(prefers-color-scheme: dark)')
-      .addEventListener('change', (e) => {
-        // Only update if user hasn't manually set a preference
-        if (!localStorage.getItem(STORAGE_KEY)) {
-          applyTheme(e.matches ? THEME_DARK : THEME_LIGHT);
-        }
-      });
+      .addEventListener('change', () => { if (!getStoredPreference()) applyTheme(getThemePreference()); });
+    window.addEventListener('storage', (e) => {
+      if (e.key === STORAGE_KEY || e.key === null) applyTheme(getThemePreference());
+    });
+    window.addEventListener('pageshow', (e) => { if (e.persisted) applyTheme(getThemePreference()); });
   }
 
   // Initialize when DOM is ready (script is deferred, so DOM is already parsed)
